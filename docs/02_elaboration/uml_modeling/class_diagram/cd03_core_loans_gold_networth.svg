@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1472" height="818" viewBox="0 0 1472 818">
+  <rect x="0" y="0" width="1472" height="818" fill="#FFFFFF"/>
+  <g id="relationships">
+    <path d="M 430.0 96.0 L 518.0 96.0" fill="none" stroke="#111111" stroke-width="1.2"/>
+<polyline points="507.5,91.0 518.0,96.0 507.5,101.0" fill="none" stroke="#111111" stroke-width="1.25"/>
+<text x="474.0" y="86.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">delegates</text>
+<path d="M 942.0 116.0 L 1030.0 116.0" fill="none" stroke="#111111" stroke-width="1.2"/>
+<polyline points="1019.5,111.0 1030.0,116.0 1019.5,121.0" fill="none" stroke="#111111" stroke-width="1.25"/>
+<text x="986.0" y="106.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">persists</text>
+<path d="M 430.0 360.0 L 518.0 360.0" fill="none" stroke="#111111" stroke-width="1.2"/>
+<polyline points="507.5,355.0 518.0,360.0 507.5,365.0" fill="none" stroke="#111111" stroke-width="1.25"/>
+<text x="474.0" y="350.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">delegates</text>
+<path d="M 942.0 376.0 L 1030.0 376.0" fill="none" stroke="#111111" stroke-width="1.2"/>
+<polyline points="1019.5,371.0 1030.0,376.0 1019.5,381.0" fill="none" stroke="#111111" stroke-width="1.25"/>
+<text x="986.0" y="366.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">persists WAC</text>
+<path d="M 430.0 622.0 L 518.0 622.0" fill="none" stroke="#111111" stroke-width="1.2"/>
+<polyline points="507.5,617.0 518.0,622.0 507.5,627.0" fill="none" stroke="#111111" stroke-width="1.25"/>
+<text x="474.0" y="612.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">queries</text>
+<path d="M 942.0 646.0 L 1030.0 646.0" fill="none" stroke="#111111" stroke-width="1.2"/>
+<polyline points="1019.5,641.0 1030.0,646.0 1019.5,651.0" fill="none" stroke="#111111" stroke-width="1.25"/>
+<text x="986.0" y="636.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">snapshots</text>
+<path d="M 942.0 596.0 L 986.0 596.0 L 986.0 456.0 L 1030.0 456.0" fill="none" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4"/>
+<polyline points="1019.5,451.0 1030.0,456.0 1019.5,461.0" fill="none" stroke="#111111" stroke-width="1.25"/>
+<text x="952.0" y="524.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">aggregates</text>
+  </g>
+  <g id="classes">
+    <rect x="34" y="40" width="396" height="104" fill="#7CCDF4" stroke="#111111" stroke-width="1.25"/>
+<text x="232.0" y="57" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">&lt;&lt;Controller&gt;&gt;</text>
+<text x="232.0" y="76" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111111">LoanController</text>
+<line x1="34" y1="84" x2="430" y2="84" stroke="#111111" stroke-width="1.15"/>
+<text x="43" y="107.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+createContract(req : Request) : JsonResponse</text>
+<text x="43" y="129.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+recordPayment(id : int, req : Request) : JsonResponse</text>
+<rect x="34" y="292" width="396" height="126" fill="#7CCDF4" stroke="#111111" stroke-width="1.25"/>
+<text x="232.0" y="309" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">&lt;&lt;Controller&gt;&gt;</text>
+<text x="232.0" y="328" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111111">GoldController</text>
+<line x1="34" y1="336" x2="430" y2="336" stroke="#111111" stroke-width="1.15"/>
+<text x="43" y="359.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+buy(req : Request) : JsonResponse</text>
+<text x="43" y="381.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+sell(req : Request) : JsonResponse</text>
+<text x="43" y="403.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+revalue(req : Request) : JsonResponse</text>
+<rect x="34" y="564" width="396" height="104" fill="#7CCDF4" stroke="#111111" stroke-width="1.25"/>
+<text x="232.0" y="581" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">&lt;&lt;Controller&gt;&gt;</text>
+<text x="232.0" y="600" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111111">AnalyticsDashboardController</text>
+<line x1="34" y1="608" x2="430" y2="608" stroke="#111111" stroke-width="1.15"/>
+<text x="43" y="631.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+netWorthOverview(req : Request) : JsonResponse</text>
+<text x="43" y="653.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+sixMonthTrend(req : Request) : JsonResponse</text>
+<rect x="518" y="40" width="424" height="164" fill="#7CCDF4" stroke="#111111" stroke-width="1.25"/>
+<text x="730.0" y="57" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">&lt;&lt;Service&gt;&gt;</text>
+<text x="730.0" y="76" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111111">LoanService</text>
+<line x1="518" y1="84" x2="942" y2="84" stroke="#111111" stroke-width="1.15"/>
+<text x="527" y="107.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-loanDao : LoanDAO</text>
+<text x="527" y="129.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-ledgerService : LedgerService</text>
+<line x1="518" y1="144" x2="942" y2="144" stroke="#111111" stroke-width="1.15"/>
+<text x="527" y="167.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+disburseLoan(userId : int, dto : array) : array</text>
+<text x="527" y="189.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+payInstallmentSplit(loanId : int, prin : string, intr : string) : array</text>
+<rect x="518" y="292" width="424" height="164" fill="#7CCDF4" stroke="#111111" stroke-width="1.25"/>
+<text x="730.0" y="309" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">&lt;&lt;Service&gt;&gt;</text>
+<text x="730.0" y="328" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111111">GoldAssetService</text>
+<line x1="518" y1="336" x2="942" y2="336" stroke="#111111" stroke-width="1.15"/>
+<text x="527" y="359.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-goldDao : GoldHoldingDAO</text>
+<text x="527" y="381.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-ledgerService : LedgerService</text>
+<line x1="518" y1="396" x2="942" y2="396" stroke="#111111" stroke-width="1.15"/>
+<text x="527" y="419.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+buyAndRecalcWac(userId : int, qtyChi : string, price : string) : array</text>
+<text x="527" y="441.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+sellAndRealizePnl(userId : int, qtyChi : string, price : string) : array</text>
+<rect x="518" y="564" width="424" height="208" fill="#7CCDF4" stroke="#111111" stroke-width="1.25"/>
+<text x="730.0" y="581" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">&lt;&lt;Service&gt;&gt;</text>
+<text x="730.0" y="600" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111111">NetWorthAnalyticsService</text>
+<line x1="518" y1="608" x2="942" y2="608" stroke="#111111" stroke-width="1.15"/>
+<text x="527" y="631.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-snapshotDao : NetWorthSnapshotDAO</text>
+<text x="527" y="653.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-loanDao : LoanDAO</text>
+<text x="527" y="675.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-goldDao : GoldHoldingDAO</text>
+<line x1="518" y1="690" x2="942" y2="690" stroke="#111111" stroke-width="1.15"/>
+<text x="527" y="713.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+computeCurrentNetWorth(userId : int) : array</text>
+<text x="527" y="735.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+computeSafeSavingRate(inc : string, exp : string) : ?string</text>
+<text x="527" y="757.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+captureDailySnapshot(userId : int) : void</text>
+<rect x="1030" y="40" width="406" height="164" fill="#7CCDF4" stroke="#111111" stroke-width="1.25"/>
+<text x="1233.0" y="57" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">&lt;&lt;DAO&gt;&gt;</text>
+<text x="1233.0" y="76" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111111">LoanDAO</text>
+<line x1="1030" y1="84" x2="1436" y2="84" stroke="#111111" stroke-width="1.15"/>
+<text x="1039" y="107.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-pdo : PDO</text>
+<line x1="1030" y1="122" x2="1436" y2="122" stroke="#111111" stroke-width="1.15"/>
+<text x="1039" y="145.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+findLoanForUpdate(id : int, userId : int) : ?array</text>
+<text x="1039" y="167.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+insertScheduleBatch(loanId : int, rows : array) : void</text>
+<text x="1039" y="189.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+insertPaymentAndReducePrincipal(data : array) : void</text>
+<rect x="1030" y="292" width="406" height="164" fill="#7CCDF4" stroke="#111111" stroke-width="1.25"/>
+<text x="1233.0" y="309" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">&lt;&lt;DAO&gt;&gt;</text>
+<text x="1233.0" y="328" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111111">GoldHoldingDAO</text>
+<line x1="1030" y1="336" x2="1436" y2="336" stroke="#111111" stroke-width="1.15"/>
+<text x="1039" y="359.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-pdo : PDO</text>
+<line x1="1030" y1="374" x2="1436" y2="374" stroke="#111111" stroke-width="1.15"/>
+<text x="1039" y="397.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+findHoldingForUpdate(userId : int, type : string) : ?array</text>
+<text x="1039" y="419.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+upsertHoldingWac(id : int, qty : string, wac : string) : void</text>
+<text x="1039" y="441.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+insertGoldTx(data : array) : int</text>
+<rect x="1030" y="564" width="406" height="142" fill="#7CCDF4" stroke="#111111" stroke-width="1.25"/>
+<text x="1233.0" y="581" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">&lt;&lt;DAO&gt;&gt;</text>
+<text x="1233.0" y="600" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111111">NetWorthSnapshotDAO</text>
+<line x1="1030" y1="608" x2="1436" y2="608" stroke="#111111" stroke-width="1.15"/>
+<text x="1039" y="631.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-pdo : PDO</text>
+<line x1="1030" y1="646" x2="1436" y2="646" stroke="#111111" stroke-width="1.15"/>
+<text x="1039" y="669.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+upsertDailySnapshot(userId : int, totals : array) : void</text>
+<text x="1039" y="691.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+getSixMonthSeries(userId : int) : array</text>
+  </g>
+</svg>

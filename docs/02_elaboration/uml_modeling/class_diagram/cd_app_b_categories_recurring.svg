@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1464" height="718" viewBox="0 0 1464 718">
+  <rect x="0" y="0" width="1464" height="718" fill="#FFFFFF"/>
+  <g id="relationships">
+    <path d="M 428.0 110.0 L 474.0 110.0 L 474.0 236.0 L 518.0 236.0" fill="none" stroke="#111111" stroke-width="1.2"/>
+<polyline points="507.5,231.0 518.0,236.0 507.5,241.0" fill="none" stroke="#111111" stroke-width="1.25"/>
+<text x="474.0" y="98.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">delegates</text>
+<path d="M 428.0 298.0 L 518.0 298.0" fill="none" stroke="#111111" stroke-width="1.2"/>
+<polyline points="507.5,293.0 518.0,298.0 507.5,303.0" fill="none" stroke="#111111" stroke-width="1.25"/>
+<text x="474.0" y="288.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">configures</text>
+<path d="M 428.0 486.0 L 474.0 486.0 L 474.0 356.0 L 518.0 356.0" fill="none" stroke="#111111" stroke-width="1.2"/>
+<polyline points="507.5,351.0 518.0,356.0 507.5,361.0" fill="none" stroke="#111111" stroke-width="1.25"/>
+<text x="474.0" y="504.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">triggers SYS01</text>
+<path d="M 942.0 226.0 L 984.0 226.0 L 984.0 126.0 L 1030.0 126.0" fill="none" stroke="#111111" stroke-width="1.2"/>
+<polyline points="1019.5,121.0 1030.0,126.0 1019.5,131.0" fill="none" stroke="#111111" stroke-width="1.25"/>
+<text x="984.0" y="114.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">archives BR02</text>
+<path d="M 942.0 336.0 L 1030.0 336.0" fill="none" stroke="#111111" stroke-width="1.2"/>
+<polyline points="1019.5,331.0 1030.0,336.0 1019.5,341.0" fill="none" stroke="#111111" stroke-width="1.25"/>
+<text x="986.0" y="324.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">locks uk_once</text>
+<path d="M 1228.0 422.0 L 1228.0 476.0" fill="none" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4"/>
+<polyline points="1233.0,465.5 1228.0,476.0 1223.0,465.5" fill="none" stroke="#111111" stroke-width="1.25"/>
+<text x="1254.0" y="462.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">maps</text>
+  </g>
+  <g id="classes">
+    <rect x="38" y="42" width="390" height="126" fill="#7CCDF4" stroke="#111111" stroke-width="1.25"/>
+<text x="233.0" y="59" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">&lt;&lt;Controller&gt;&gt;</text>
+<text x="233.0" y="78" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111111">CategoryController</text>
+<line x1="38" y1="86" x2="428" y2="86" stroke="#111111" stroke-width="1.15"/>
+<text x="47" y="109.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+list(req : Request) : JsonResponse</text>
+<text x="47" y="131.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+create(req : Request) : JsonResponse</text>
+<text x="47" y="153.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+archiveOrDelete(id : int, req : Request) : JsonResponse</text>
+<rect x="38" y="236" width="390" height="104" fill="#7CCDF4" stroke="#111111" stroke-width="1.25"/>
+<text x="233.0" y="253" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">&lt;&lt;Controller&gt;&gt;</text>
+<text x="233.0" y="272" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111111">RecurringController</text>
+<line x1="38" y1="280" x2="428" y2="280" stroke="#111111" stroke-width="1.15"/>
+<text x="47" y="303.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+createSchedule(req : Request) : JsonResponse</text>
+<text x="47" y="325.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+pauseOrResume(id : int, req : Request) : JsonResponse</text>
+<rect x="38" y="412" width="390" height="120" fill="#7CCDF4" stroke="#111111" stroke-width="1.25"/>
+<text x="233.0" y="429" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">&lt;&lt;Controller&gt;&gt;</text>
+<text x="233.0" y="448" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111111">RecurringWorker</text>
+<line x1="38" y1="456" x2="428" y2="456" stroke="#111111" stroke-width="1.15"/>
+<text x="47" y="479.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-batchLimit : int</text>
+<line x1="38" y1="494" x2="428" y2="494" stroke="#111111" stroke-width="1.15"/>
+<text x="47" y="517.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+processDueSchedules(today : string) : array</text>
+<rect x="518" y="180" width="424" height="208" fill="#7CCDF4" stroke="#111111" stroke-width="1.25"/>
+<text x="730.0" y="197" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">&lt;&lt;Service&gt;&gt;</text>
+<text x="730.0" y="216" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111111">RecurringService</text>
+<line x1="518" y1="224" x2="942" y2="224" stroke="#111111" stroke-width="1.15"/>
+<text x="527" y="247.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-ruleDao : RecurringRuleDAO</text>
+<text x="527" y="269.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-ledgerService : LedgerService</text>
+<text x="527" y="291.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-budgetService : BudgetService</text>
+<line x1="518" y1="306" x2="942" y2="306" stroke="#111111" stroke-width="1.15"/>
+<text x="527" y="329.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+computeClampedNextDate(anchorDay : int, ym : string) : string</text>
+<text x="527" y="351.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+executeSingleScheduleIsolated(schedule : array) : void</text>
+<text x="527" y="373.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+manageCategoryLifecycle(userId : int, dto : array) : array</text>
+<rect x="1030" y="42" width="396" height="164" fill="#7CCDF4" stroke="#111111" stroke-width="1.25"/>
+<text x="1228.0" y="59" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">&lt;&lt;DAO&gt;&gt;</text>
+<text x="1228.0" y="78" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111111">CategoryDAO</text>
+<line x1="1030" y1="86" x2="1426" y2="86" stroke="#111111" stroke-width="1.15"/>
+<text x="1039" y="109.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-pdo : PDO</text>
+<line x1="1030" y1="124" x2="1426" y2="124" stroke="#111111" stroke-width="1.15"/>
+<text x="1039" y="147.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+listActiveByUser(userId : int) : array</text>
+<text x="1039" y="169.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+hasLinkedTransactions(catId : int) : bool</text>
+<text x="1039" y="191.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+softArchive(catId : int, userId : int) : void</text>
+<rect x="1030" y="258" width="396" height="164" fill="#7CCDF4" stroke="#111111" stroke-width="1.25"/>
+<text x="1228.0" y="275" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">&lt;&lt;DAO&gt;&gt;</text>
+<text x="1228.0" y="294" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111111">RecurringRuleDAO</text>
+<line x1="1030" y1="302" x2="1426" y2="302" stroke="#111111" stroke-width="1.15"/>
+<text x="1039" y="325.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-pdo : PDO</text>
+<line x1="1030" y1="340" x2="1426" y2="340" stroke="#111111" stroke-width="1.15"/>
+<text x="1039" y="363.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+findDueSchedules(today : string) : array</text>
+<text x="1039" y="385.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+insertExecutionUnique(schedId : int, due : string) : int</text>
+<text x="1039" y="407.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+updateNextDueDate(schedId : int, nextDate : string) : void</text>
+<rect x="1030" y="476" width="396" height="208" fill="#7CCDF4" stroke="#111111" stroke-width="1.25"/>
+<text x="1228.0" y="493" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">&lt;&lt;Entity&gt;&gt;</text>
+<text x="1228.0" y="512" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111111">RecurringSchedule</text>
+<line x1="1030" y1="520" x2="1426" y2="520" stroke="#111111" stroke-width="1.15"/>
+<text x="1039" y="543.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-id : int</text>
+<text x="1039" y="565.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-dayOfMonth : int</text>
+<text x="1039" y="587.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-nextDueDate : string</text>
+<text x="1039" y="609.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-executionMode : string</text>
+<text x="1039" y="631.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-status : string</text>
+<line x1="1030" y1="646" x2="1426" y2="646" stroke="#111111" stroke-width="1.15"/>
+<text x="1039" y="669.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+isAutoPost() : bool</text>
+  </g>
+</svg>

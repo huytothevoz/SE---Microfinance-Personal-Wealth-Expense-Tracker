@@ -1,158 +1,85 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 650" width="980" height="650" font-family="Segoe UI, Arial, sans-serif">
-  
-  <defs>
-    <filter id="shadow" x="-4%" y="-4%" width="108%" height="112%">
-      <feDropShadow dx="0" dy="2" stdDeviation="2.2" flood-color="#0f172a" flood-opacity="0.10"/>
-    </filter>
-    <marker id="sq-navy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e3a8a"/>
-    </marker>
-    <marker id="sq-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#be123c"/>
-    </marker>
-    <marker id="sq-ret" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
-      <path d="M 0 1 L 10 5 L 0 9" fill="none" stroke="#334155" stroke-width="1.8"/>
-    </marker>
-  </defs>
-
-  <rect width="980" height="650" fill="#ffffff"/>
-  <rect x="12" y="10" width="956" height="630" rx="8" fill="#fcfdff" stroke="#1e293b" stroke-width="2.4"/>
-  <rect x="12" y="10" width="956" height="40" rx="8" fill="#1e293b"/>
-  <text x="490" y="36" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">Sơ đồ Tuần tự SQ03 — Chuyển khoản Chống Deadlock (Lock ASC) &amp; Đảo Bút toán Reversal (UC03/UC04)</text>
-
-  
-        <line x1="92" y1="110" x2="92" y2="590" stroke="#0284c7" stroke-width="1.6" stroke-dasharray="6,4" opacity="0.55"/>
-        <rect x="87" y="124" width="10" height="456" rx="3" fill="#eff6ff" stroke="#0284c7" stroke-width="1.2" opacity="0.82"/>
-        
-        <line x1="250" y1="110" x2="250" y2="590" stroke="#4f46e5" stroke-width="1.6" stroke-dasharray="6,4" opacity="0.55"/>
-        <rect x="245" y="124" width="10" height="456" rx="3" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.2" opacity="0.82"/>
-        
-        <line x1="410" y1="110" x2="410" y2="590" stroke="#d97706" stroke-width="1.6" stroke-dasharray="6,4" opacity="0.55"/>
-        <rect x="405" y="124" width="10" height="456" rx="3" fill="#fffbeb" stroke="#d97706" stroke-width="1.2" opacity="0.82"/>
-        
-        <line x1="570" y1="110" x2="570" y2="590" stroke="#db2777" stroke-width="1.6" stroke-dasharray="6,4" opacity="0.55"/>
-        <rect x="565" y="124" width="10" height="456" rx="3" fill="#fdf2f8" stroke="#db2777" stroke-width="1.2" opacity="0.82"/>
-        
-        <line x1="730" y1="110" x2="730" y2="590" stroke="#db2777" stroke-width="1.6" stroke-dasharray="6,4" opacity="0.55"/>
-        <rect x="725" y="124" width="10" height="456" rx="3" fill="#fdf2f8" stroke="#db2777" stroke-width="1.2" opacity="0.82"/>
-        
-        <line x1="890" y1="110" x2="890" y2="590" stroke="#059669" stroke-width="1.6" stroke-dasharray="6,4" opacity="0.55"/>
-        <rect x="885" y="124" width="10" height="456" rx="3" fill="#ecfdf5" stroke="#059669" stroke-width="1.2" opacity="0.82"/>
-        
-  
-        <rect x="192" y="152" width="764" height="188" rx="7" fill="#fff1f2" fill-opacity="0.38" stroke="#be123c" stroke-width="2.4"/>
-        <polygon points="192,152 276.0,152 276.0,169 267.0,176 192,176" fill="#be123c"/>
-        <text x="232.0" y="169" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">critical</text>
-        <rect x="281.0" y="155" width="367.9" height="20" rx="4" fill="#ffffff" fill-opacity="0.94"/>
-        <text x="287.0" y="169.5" fill="#0f172a" font-size="12.2" font-weight="700">[Luồng A: Chuyển tiền &amp; Khóa 2 Ví theo ID Tăng dần]</text>
-        
-            <rect x="696.8" y="155" width="251.2" height="21" rx="10" fill="#be123c"/>
-            <text x="822.4" y="169.5" text-anchor="middle" fill="#ffffff" font-size="11.2" font-weight="700">[*] TRỌNG TÂM 1: LOCK ORDERING ASC</text>
-            
-        
-        <rect x="192" y="350" width="764" height="232" rx="7" fill="#fff1f2" fill-opacity="0.38" stroke="#be123c" stroke-width="2.4"/>
-        <polygon points="192,350 276.0,350 276.0,367 267.0,374 192,374" fill="#be123c"/>
-        <text x="232.0" y="367" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">critical</text>
-        <rect x="281.0" y="353" width="379.6" height="20" rx="4" fill="#ffffff" fill-opacity="0.94"/>
-        <text x="287.0" y="367.5" fill="#0f172a" font-size="12.2" font-weight="700">[Luồng B: Đảo Bút toán Bất biến (Transaction Reversal)]</text>
-        
-            <rect x="669.6" y="353" width="278.4" height="21" rx="10" fill="#be123c"/>
-            <text x="808.8" y="367.5" text-anchor="middle" fill="#ffffff" font-size="11.2" font-weight="700">[*] TRỌNG TÂM 2: ĐẢO SỔ KHÔNG XÓA CỨNG</text>
-            
-        
-  
-        <rect x="19" y="58" width="146" height="52" rx="7" fill="#eff6ff" stroke="#0284c7" stroke-width="2.2" filter="url(#shadow)"/>
-        <text x="92" y="77" text-anchor="middle" fill="#0369a1" font-size="12" font-weight="700">«Actor / SPA»</text>
-        <text x="92" y="98" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">User &amp; TxUI</text>
-        
-        <rect x="177" y="58" width="146" height="52" rx="7" fill="#eef2ff" stroke="#4f46e5" stroke-width="2.2" filter="url(#shadow)"/>
-        <text x="250" y="77" text-anchor="middle" fill="#3730a3" font-size="12" font-weight="700">«Boundary»</text>
-        <text x="250" y="98" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">LedgerController</text>
-        
-        <rect x="337" y="58" width="146" height="52" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="2.2" filter="url(#shadow)"/>
-        <text x="410" y="77" text-anchor="middle" fill="#b45309" font-size="12" font-weight="700">«Control»</text>
-        <text x="410" y="98" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">LedgerService</text>
-        
-        <rect x="497" y="58" width="146" height="52" rx="7" fill="#fdf2f8" stroke="#db2777" stroke-width="2.2" filter="url(#shadow)"/>
-        <text x="570" y="77" text-anchor="middle" fill="#9d174d" font-size="12" font-weight="700">«DataAccess»</text>
-        <text x="570" y="98" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">WalletDAO</text>
-        
-        <rect x="657" y="58" width="146" height="52" rx="7" fill="#fdf2f8" stroke="#db2777" stroke-width="2.2" filter="url(#shadow)"/>
-        <text x="730" y="77" text-anchor="middle" fill="#9d174d" font-size="12" font-weight="700">«DataAccess»</text>
-        <text x="730" y="98" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">LedgerDAO</text>
-        
-        <rect x="817" y="58" width="146" height="52" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="2.2" filter="url(#shadow)"/>
-        <text x="890" y="77" text-anchor="middle" fill="#065f46" font-size="12" font-weight="700">«Storage»</text>
-        <text x="890" y="98" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">MySQL InnoDB</text>
-        
-  
-            <line x1="98" y1="142" x2="244" y2="142" stroke="#1e3a8a" stroke-width="2.2"  marker-end="url(#sq-navy)"/>
-            <rect x="42.9" y="118" width="256.1" height="18.5" rx="4" fill="#ffffff" fill-opacity="0.96" stroke="#1e3a8a" stroke-width="0.7"/>
-            <circle cx="54.4" cy="127.2" r="8.0" fill="#1e3a8a"/>
-            <text x="54.4" y="131" text-anchor="middle" fill="#ffffff" font-size="10.2" font-weight="700">1</text>
-            <text x="66.4" y="131.5" fill="#1e3a8a" font-size="12.5" font-weight="700">POST /api/transactions/transfer</text>
-            
-            <line x1="256" y1="198" x2="404" y2="198" stroke="#be123c" stroke-width="2.4"  marker-end="url(#sq-red)"/>
-            <rect x="194.9" y="174" width="270.3" height="18.5" rx="4" fill="#ffffff" fill-opacity="0.96" stroke="#be123c" stroke-width="0.7"/>
-            <circle cx="206.4" cy="183.2" r="8.0" fill="#be123c"/>
-            <text x="206.4" y="187" text-anchor="middle" fill="#ffffff" font-size="10.2" font-weight="700">2</text>
-            <text x="218.4" y="187.5" fill="#881337" font-size="12.5" font-weight="700">postTransfer() [Sort ID min, max]</text>
-            
-            <line x1="416" y1="236" x2="564" y2="236" stroke="#be123c" stroke-width="2.4"  marker-end="url(#sq-red)"/>
-            <rect x="337.1" y="212" width="305.8" height="18.5" rx="4" fill="#ffffff" fill-opacity="0.96" stroke="#be123c" stroke-width="0.7"/>
-            <circle cx="348.6" cy="221.2" r="8.0" fill="#be123c"/>
-            <text x="348.6" y="225" text-anchor="middle" fill="#ffffff" font-size="10.2" font-weight="700">3</text>
-            <text x="360.6" y="225.5" fill="#881337" font-size="12.5" font-weight="700">SELECT 2 ví ORDER BY id ASC FOR UPDATE</text>
-            
-            <line x1="416" y1="274" x2="724" y2="274" stroke="#be123c" stroke-width="2.4"  marker-end="url(#sq-red)"/>
-            <rect x="427.8" y="250" width="284.5" height="18.5" rx="4" fill="#ffffff" fill-opacity="0.96" stroke="#be123c" stroke-width="0.7"/>
-            <circle cx="439.2" cy="259.2" r="8.0" fill="#be123c"/>
-            <text x="439.2" y="263" text-anchor="middle" fill="#ffffff" font-size="10.2" font-weight="700">4</text>
-            <text x="451.2" y="263.5" fill="#881337" font-size="12.5" font-weight="700">Ghi CREDIT Ví nguồn &amp; DEBIT Ví đích</text>
-            
-            <line x1="736" y1="314" x2="884" y2="314" stroke="#334155" stroke-width="2.0" stroke-dasharray="6,4" marker-end="url(#sq-ret)"/>
-            <rect x="689.0" y="290" width="241.9" height="18.5" rx="4" fill="#ffffff" fill-opacity="0.96" stroke="#334155" stroke-width="0.7"/>
-            <circle cx="700.5" cy="299.2" r="8.0" fill="#334155"/>
-            <text x="700.5" y="303" text-anchor="middle" fill="#ffffff" font-size="10.2" font-weight="700">5</text>
-            <text x="712.5" y="303.5" fill="#1e293b" font-size="12.5" font-weight="700">INSERT TRANSFER &amp; Commit 2 ví</text>
-            
-            <line x1="98" y1="394" x2="244" y2="394" stroke="#1e3a8a" stroke-width="2.2"  marker-end="url(#sq-navy)"/>
-            <rect x="28.8" y="370" width="284.5" height="18.5" rx="4" fill="#ffffff" fill-opacity="0.96" stroke="#1e3a8a" stroke-width="0.7"/>
-            <circle cx="40.2" cy="379.2" r="8.0" fill="#1e3a8a"/>
-            <text x="40.2" y="383" text-anchor="middle" fill="#ffffff" font-size="10.2" font-weight="700">6</text>
-            <text x="52.2" y="383.5" fill="#1e3a8a" font-size="12.5" font-weight="700">POST /api/transactions/{id}/reverse</text>
-            
-            <line x1="416" y1="432" x2="724" y2="432" stroke="#be123c" stroke-width="2.4"  marker-end="url(#sq-red)"/>
-            <rect x="431.3" y="408" width="277.4" height="18.5" rx="4" fill="#ffffff" fill-opacity="0.96" stroke="#be123c" stroke-width="0.7"/>
-            <circle cx="442.8" cy="417.2" r="8.0" fill="#be123c"/>
-            <text x="442.8" y="421" text-anchor="middle" fill="#ffffff" font-size="10.2" font-weight="700">7</text>
-            <text x="454.8" y="421.5" fill="#881337" font-size="12.5" font-weight="700">lockTxForUpdate() [status==POSTED]</text>
-            
-            <line x1="416" y1="470" x2="564" y2="470" stroke="#be123c" stroke-width="2.4"  marker-end="url(#sq-red)"/>
-            <rect x="347.8" y="446" width="284.5" height="18.5" rx="4" fill="#ffffff" fill-opacity="0.96" stroke="#be123c" stroke-width="0.7"/>
-            <circle cx="359.2" cy="455.2" r="8.0" fill="#be123c"/>
-            <text x="359.2" y="459" text-anchor="middle" fill="#ffffff" font-size="10.2" font-weight="700">8</text>
-            <text x="371.2" y="459.5" fill="#881337" font-size="12.5" font-weight="700">lockWalletForUpdate() &amp; Check số dư</text>
-            
-            <line x1="416" y1="508" x2="724" y2="508" stroke="#be123c" stroke-width="2.4"  marker-end="url(#sq-red)"/>
-            <rect x="441.9" y="484" width="256.1" height="18.5" rx="4" fill="#ffffff" fill-opacity="0.96" stroke="#be123c" stroke-width="0.7"/>
-            <circle cx="453.4" cy="493.2" r="8.0" fill="#be123c"/>
-            <text x="453.4" y="497" text-anchor="middle" fill="#ffffff" font-size="10.2" font-weight="700">9</text>
-            <text x="465.4" y="497.5" fill="#881337" font-size="12.5" font-weight="700">UPDATE tx gốc status='REVERSED'</text>
-            
-            <line x1="736" y1="544" x2="884" y2="544" stroke="#be123c" stroke-width="2.4"  marker-end="url(#sq-red)"/>
-            <rect x="656.4" y="520" width="291.6" height="18.5" rx="4" fill="#ffffff" fill-opacity="0.96" stroke="#be123c" stroke-width="0.7"/>
-            <circle cx="667.9" cy="529.2" r="8.0" fill="#be123c"/>
-            <text x="667.9" y="533" text-anchor="middle" fill="#ffffff" font-size="10.2" font-weight="700">10</text>
-            <text x="679.9" y="533.5" fill="#881337" font-size="12.5" font-weight="700">INSERT tx đối ứng (Đảo DEBIT/CREDIT)</text>
-            
-            <line x1="244" y1="574" x2="98" y2="574" stroke="#334155" stroke-width="2.0" stroke-dasharray="6,4" marker-end="url(#sq-ret)"/>
-            <rect x="46.5" y="550" width="249.0" height="18.5" rx="4" fill="#ffffff" fill-opacity="0.96" stroke="#334155" stroke-width="0.7"/>
-            <circle cx="58.0" cy="559.2" r="8.0" fill="#334155"/>
-            <text x="58.0" y="563" text-anchor="middle" fill="#ffffff" font-size="10.2" font-weight="700">11</text>
-            <text x="70.0" y="563.5" fill="#1e293b" font-size="12.5" font-weight="700">200 OK (Mã chứng từ gốc &amp; đảo)</text>
-            
-
-  <rect x="20" y="598" width="940" height="34" rx="6" fill="#0f172a"/>
-  <text x="490" y="620" text-anchor="middle" fill="#fbbf24" font-size="12.6" font-weight="700">[*] TRỌNG TÂM: Khóa 2 ví theo thứ tự ID tăng dần triệt tiêu hoàn toàn Circular Wait Deadlock; Đảo giao dịch sinh bút toán đối ứng ngược dấu.</text>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="740" viewBox="0 0 980 740">
+  <rect x="0" y="0" width="980" height="740" fill="#FFFFFF"/>
+  <line x1="68" y1="84" x2="68" y2="658" stroke="#374151" stroke-width="1.25"/>
+<line x1="266" y1="62" x2="266" y2="664" stroke="#374151" stroke-width="1.25"/>
+<line x1="476" y1="62" x2="476" y2="664" stroke="#374151" stroke-width="1.25"/>
+<line x1="690" y1="62" x2="690" y2="664" stroke="#374151" stroke-width="1.25"/>
+<line x1="896" y1="62" x2="896" y2="664" stroke="#374151" stroke-width="1.25"/>
+<g>
+<circle cx="68.0" cy="14.0" r="7.5" fill="#FFFFFF" stroke="#C026D3" stroke-width="1.8"/>
+<line x1="68.0" y1="21.5" x2="68.0" y2="37.0" stroke="#C026D3" stroke-width="1.8"/>
+<line x1="57.0" y1="27.0" x2="79.0" y2="27.0" stroke="#C026D3" stroke-width="1.8"/>
+<line x1="68.0" y1="37.0" x2="58.5" y2="49.0" stroke="#C026D3" stroke-width="1.8"/>
+<line x1="68.0" y1="37.0" x2="77.5" y2="49.0" stroke="#C026D3" stroke-width="1.8"/>
+<text x="68.0" y="64.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="700" fill="#111827">Người dùng</text>
+<text x="68.0" y="80.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="700" fill="#111827">(A01)</text>
+</g>
+<g>
+<circle cx="68.0" cy="668.0" r="7.5" fill="#FFFFFF" stroke="#C026D3" stroke-width="1.8"/>
+<line x1="68.0" y1="675.5" x2="68.0" y2="691.0" stroke="#C026D3" stroke-width="1.8"/>
+<line x1="57.0" y1="681.0" x2="79.0" y2="681.0" stroke="#C026D3" stroke-width="1.8"/>
+<line x1="68.0" y1="691.0" x2="58.5" y2="703.0" stroke="#C026D3" stroke-width="1.8"/>
+<line x1="68.0" y1="691.0" x2="77.5" y2="703.0" stroke="#C026D3" stroke-width="1.8"/>
+<text x="68.0" y="718.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="700" fill="#111827">Người dùng</text>
+<text x="68.0" y="734.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="700" fill="#111827">(A01)</text>
+</g>
+<g>
+<rect x="188.0" y="16.0" width="156.0" height="46.0" rx="5" ry="5" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.7"/>
+<text x="266.0" y="35.6" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#111827">Transaction</text>
+<text x="266.0" y="52.1" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#111827">Controller</text>
+</g>
+<g>
+<rect x="188.0" y="664.0" width="156.0" height="46.0" rx="5" ry="5" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.7"/>
+<text x="266.0" y="683.6" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#111827">Transaction</text>
+<text x="266.0" y="700.1" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#111827">Controller</text>
+</g>
+<g>
+<rect x="399.0" y="16.0" width="154.0" height="46.0" rx="5" ry="5" fill="#FFFFFF" stroke="#06B6D4" stroke-width="1.7"/>
+<text x="476.0" y="44.2" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111827">LedgerService</text>
+</g>
+<g>
+<rect x="399.0" y="664.0" width="154.0" height="46.0" rx="5" ry="5" fill="#FFFFFF" stroke="#06B6D4" stroke-width="1.7"/>
+<text x="476.0" y="692.2" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111827">LedgerService</text>
+</g>
+<g>
+<rect x="613.0" y="16.0" width="154.0" height="46.0" rx="5" ry="5" fill="#FFFFFF" stroke="#14B8A6" stroke-width="1.7"/>
+<text x="690.0" y="35.6" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#111827">ExchangeRate</text>
+<text x="690.0" y="52.1" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#111827">Service</text>
+</g>
+<g>
+<rect x="613.0" y="664.0" width="154.0" height="46.0" rx="5" ry="5" fill="#FFFFFF" stroke="#14B8A6" stroke-width="1.7"/>
+<text x="690.0" y="683.6" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#111827">ExchangeRate</text>
+<text x="690.0" y="700.1" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#111827">Service</text>
+</g>
+<g>
+<rect x="818.0" y="16.0" width="156.0" height="46.0" rx="5" ry="5" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="1.7"/>
+<text x="896.0" y="35.6" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#111827">WalletDAO /</text>
+<text x="896.0" y="52.1" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#111827">LedgerDAO</text>
+</g>
+<g>
+<rect x="818.0" y="664.0" width="156.0" height="46.0" rx="5" ry="5" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="1.7"/>
+<text x="896.0" y="683.6" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#111827">WalletDAO /</text>
+<text x="896.0" y="700.1" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#111827">LedgerDAO</text>
+</g>
+<rect x="24.0" y="114.0" width="938.0" height="534.0" fill="none" stroke="#4B5563" stroke-width="1.3"/>
+<polygon points="24.0,114.0 70.0,114.0 70.0,130.0 62.0,137.0 24.0,137.0" fill="#FFFFFF" stroke="#4B5563" stroke-width="1.3"/>
+<text x="45.0" y="130.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#111827">alt</text>
+<text x="505.0" y="132.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.6" font-weight="700" stroke="#FFFFFF" stroke-width="4.5" stroke-linejoin="round">[[Luồng A: Chuyển khoản Nội bộ Khóa ví ID ASC chống Deadlock (UC03, BR05)]]</text><text x="505.0" y="132.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.6" font-weight="700" fill="#1E293B">[[Luồng A: Chuyển khoản Nội bộ Khóa ví ID ASC chống Deadlock (UC03, BR05)]]</text>
+<line x1="24.0" y1="398.0" x2="962.0" y2="398.0" stroke="#4B5563" stroke-width="1.2" stroke-dasharray="5,4"/>
+<text x="505.0" y="416.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.6" font-weight="700" stroke="#FFFFFF" stroke-width="4.5" stroke-linejoin="round">[[Luồng B: Đảo Bút toán Giao dịch Sổ cái Bất biến (UC04, BR06)]]</text><text x="505.0" y="416.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.6" font-weight="700" fill="#1E293B">[[Luồng B: Đảo Bút toán Giao dịch Sổ cái Bất biến (UC04, BR06)]]</text>
+<g><line x1="78.5" y1="168.0" x2="266.0" y2="168.0" stroke="#1F2937" stroke-width="1.35"/><polygon points="266.0,168.0 257.5,163.6 257.5,172.4" fill="#1F2937"/><circle cx="68.0" cy="168.0" r="10.5" fill="#111827"/><text x="68.0" y="172.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">1</text><text x="171.0" y="143.3" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="600" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">POST /transfers</text><text x="171.0" y="143.3" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="600" fill="#111827">POST /transfers</text><text x="171.0" y="159.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="600" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">(fromId, toId, amt)</text><text x="171.0" y="159.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="600" fill="#111827">(fromId, toId, amt)</text></g>
+<g><line x1="276.5" y1="210.0" x2="476.0" y2="210.0" stroke="#1F2937" stroke-width="1.35"/><polygon points="476.0,210.0 467.5,205.6 467.5,214.4" fill="#1F2937"/><circle cx="266.0" cy="210.0" r="10.5" fill="#111827"/><text x="266.0" y="214.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">2</text><text x="375.0" y="185.3" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="600" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">transferLockAsc()</text><text x="375.0" y="185.3" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="600" fill="#111827">transferLockAsc()</text><text x="375.0" y="201.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="600" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">(minId -&gt; maxId)</text><text x="375.0" y="201.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="600" fill="#111827">(minId -&gt; maxId)</text></g>
+<g><line x1="486.5" y1="252.0" x2="896.0" y2="252.0" stroke="#1F2937" stroke-width="1.35"/><polygon points="896.0,252.0 887.5,247.6 887.5,256.4" fill="#1F2937"/><circle cx="476.0" cy="252.0" r="10.5" fill="#111827"/><text x="476.0" y="256.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">3</text><text x="690.0" y="243.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="600" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">SELECT ... FOR UPDATE ORDER BY id ASC</text><text x="690.0" y="243.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="600" fill="#111827">SELECT ... FOR UPDATE ORDER BY id ASC</text></g>
+<g><line x1="486.5" y1="294.0" x2="690.0" y2="294.0" stroke="#1F2937" stroke-width="1.35"/><polygon points="690.0,294.0 681.5,289.6 681.5,298.4" fill="#1F2937"/><circle cx="476.0" cy="294.0" r="10.5" fill="#111827"/><text x="476.0" y="298.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">4</text><text x="587.0" y="269.3" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="600" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">getSnapshotRate()</text><text x="587.0" y="269.3" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="600" fill="#111827">getSnapshotRate()</text><text x="587.0" y="285.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="600" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">(fromCur, toCur)</text><text x="587.0" y="285.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="600" fill="#111827">(fromCur, toCur)</text></g>
+<g><line x1="486.5" y1="340.0" x2="896.0" y2="340.0" stroke="#1F2937" stroke-width="1.35"/><polygon points="896.0,340.0 887.5,335.6 887.5,344.4" fill="#1F2937"/><circle cx="476.0" cy="340.0" r="10.5" fill="#111827"/><text x="476.0" y="344.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">5</text><text x="690.0" y="331.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="600" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">insertTransfer(CREDIT Nguồn, DEBIT Đích)</text><text x="690.0" y="331.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="600" fill="#111827">insertTransfer(CREDIT Nguồn, DEBIT Đích)</text></g>
+<g><line x1="465.5" y1="382.0" x2="68.0" y2="382.0" stroke="#1F2937" stroke-width="1.35" stroke-dasharray="5,3.5"/><polyline points="76.5,377.6 68.0,382.0 76.5,386.4" fill="none" stroke="#1F2937" stroke-width="1.45"/><circle cx="476.0" cy="382.0" r="10.5" fill="#111827"/><text x="476.0" y="386.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">6</text><text x="268.0" y="373.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="600" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">201 Created (Chuyển ví thành công — Net Worth không đổi)</text><text x="268.0" y="373.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="600" fill="#111827">201 Created (Chuyển ví thành công — Net Worth không đổi)</text></g>
+<g><line x1="78.5" y1="452.0" x2="266.0" y2="452.0" stroke="#1F2937" stroke-width="1.35"/><polygon points="266.0,452.0 257.5,447.6 257.5,456.4" fill="#1F2937"/><circle cx="68.0" cy="452.0" r="10.5" fill="#111827"/><text x="68.0" y="456.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">7</text><text x="171.0" y="427.3" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="600" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">POST /tx/{id}/reverse</text><text x="171.0" y="427.3" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="600" fill="#111827">POST /tx/{id}/reverse</text><text x="171.0" y="443.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="600" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">(Lý do hủy chứng từ)</text><text x="171.0" y="443.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="600" fill="#111827">(Lý do hủy chứng từ)</text></g>
+<g><line x1="276.5" y1="494.0" x2="476.0" y2="494.0" stroke="#1F2937" stroke-width="1.35"/><polygon points="476.0,494.0 467.5,489.6 467.5,498.4" fill="#1F2937"/><circle cx="266.0" cy="494.0" r="10.5" fill="#111827"/><text x="266.0" y="498.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">8</text><text x="375.0" y="469.3" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="600" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">reverseTransaction()</text><text x="375.0" y="469.3" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="600" fill="#111827">reverseTransaction()</text><text x="375.0" y="485.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="600" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">(txId, userId)</text><text x="375.0" y="485.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="600" fill="#111827">(txId, userId)</text></g>
+<g><line x1="486.5" y1="536.0" x2="896.0" y2="536.0" stroke="#1F2937" stroke-width="1.35"/><polygon points="896.0,536.0 887.5,531.6 887.5,540.4" fill="#1F2937"/><circle cx="476.0" cy="536.0" r="10.5" fill="#111827"/><text x="476.0" y="540.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">9</text><text x="690.0" y="527.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="600" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">lockOriginalTx(POSTED) &amp; đảo dấu DEBIT &lt;-&gt; CREDIT</text><text x="690.0" y="527.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="600" fill="#111827">lockOriginalTx(POSTED) &amp; đảo dấu DEBIT &lt;-&gt; CREDIT</text></g>
+<g>
+<rect x="320.0" y="550.0" width="566.0" height="38.0" rx="3" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.25"/>
+<text x="603.0" y="573.8" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#111827">Giữ nguyên fx_rate_snapshot gốc &amp; gắn original_transaction_id (BR04, BR06)</text>
+</g>
+<g><line x1="465.5" y1="630.0" x2="68.0" y2="630.0" stroke="#1F2937" stroke-width="1.35" stroke-dasharray="5,3.5"/><polyline points="76.5,625.6 68.0,630.0 76.5,634.4" fill="none" stroke="#1F2937" stroke-width="1.45"/><circle cx="476.0" cy="630.0" r="10.5" fill="#111827"/><text x="476.0" y="634.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">10</text><text x="268.0" y="621.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="600" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">201 Created (Chứng từ REVERSAL &amp; khôi phục số dư ví)</text><text x="268.0" y="621.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.8" font-weight="600" fill="#111827">201 Created (Chứng từ REVERSAL &amp; khôi phục số dư ví)</text></g>
 </svg>

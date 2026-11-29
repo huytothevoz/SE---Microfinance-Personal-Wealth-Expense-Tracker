@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 640" width="980" height="640" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#1E293B"/>
+    </marker>
+  </defs>
+
+  <rect width="980" height="640" fill="#FFFFFF"/>
+
+  <rect x="18" y="16" width="944" height="608" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="18" y="16" width="944" height="44" fill="#E2E8F0" stroke="#1E293B" stroke-width="1.8"/>
+  <line x1="318" y1="16" x2="318" y2="624" stroke="#1E293B" stroke-width="1.5"/>
+  <line x1="662" y1="16" x2="662" y2="624" stroke="#1E293B" stroke-width="1.5"/>
+
+  <text x="168" y="44" text-anchor="middle" font-size="15.2" font-weight="700" fill="#0F172A">Người dùng (A01)</text>
+  <text x="490" y="44" text-anchor="middle" font-size="15.2" font-weight="700" fill="#0F172A">GoalService (Earmarking)</text>
+  <text x="812" y="44" text-anchor="middle" font-size="15.2" font-weight="700" fill="#0F172A">GoalDAO &amp; WalletDAO</text>
+
+  <path d="M 168.0 107.0 L 168.0 143.0" fill="none" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 296.0 172.0 L 683.0 172.0" fill="none" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 812.0 201.0 L 812.0 234.0 L 490.0 234.0 L 490.0 256.0" fill="none" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 352.0 296.0 L 296.0 296.0" fill="none" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="326.0" y="286.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.2" font-weight="700" stroke="#FFFFFF" stroke-width="4.5" stroke-linejoin="round">[Không]</text><text x="326.0" y="286.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.2" font-weight="700" fill="#1E293B">[Không]</text>
+<path d="M 628.0 296.0 L 812.0 296.0 L 812.0 389.0" fill="none" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="692.0" y="286.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.2" font-weight="700" stroke="#FFFFFF" stroke-width="4.5" stroke-linejoin="round">[Hợp lệ]</text><text x="692.0" y="286.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.2" font-weight="700" fill="#1E293B">[Hợp lệ]</text>
+<path d="M 683.0 418.0 L 636.0 418.0" fill="none" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 490.0 447.0 L 490.0 500.0" fill="none" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 344.0 528.0 L 296.0 528.0" fill="none" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 40.0 296.0 L 28.0 296.0 L 28.0 590.0 L 155.0 590.0" fill="none" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 168.0 556.0 L 168.0 577.0" fill="none" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arr)"/>
+  <circle cx="168.0" cy="96.0" r="11" fill="#111827"/>
+<circle cx="168.0" cy="590.0" r="13" fill="#FFFFFF" stroke="#111827" stroke-width="2.4"/><circle cx="168.0" cy="590.0" r="7.5" fill="#111827"/>
+<g>
+<rect x="40.0" y="143.0" width="256.0" height="58.0" rx="16" ry="16" fill="#BCE3FA" stroke="#1E293B" stroke-width="1.6"/>
+<text x="168.0" y="168.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">1. Chọn Nạp Phong tỏa</text>
+<text x="168.0" y="186.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">(DEPOSIT) hoặc Rút (WITHDRAW)</text>
+</g>
+<g>
+<rect x="683.0" y="143.0" width="258.0" height="58.0" rx="16" ry="16" fill="#BCE3FA" stroke="#1E293B" stroke-width="1.6"/>
+<text x="812.0" y="168.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">2. Khóa Dòng Ví &amp; Mục tiêu</text>
+<text x="812.0" y="186.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">(SELECT ... FOR UPDATE)</text>
+</g>
+<g>
+<polygon points="490.0,256.0 628.0,296.0 490.0,336.0 352.0,296.0" fill="#FEF9C3" stroke="#1E293B" stroke-width="1.6"/>
+<text x="490.0" y="292.6" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.4" font-weight="700" fill="#111827">Thỏa biên Khả dụng Ví</text>
+<text x="490.0" y="309.1" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.4" font-weight="700" fill="#111827">(hoặc &lt;= current_amount)?</text>
+</g>
+<g>
+<rect x="40.0" y="267.0" width="256.0" height="58.0" rx="16" ry="16" fill="#BCE3FA" stroke="#1E293B" stroke-width="1.6"/>
+<text x="168.0" y="292.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">Báo lỗi 422 Vượt Khả dụng</text>
+<text x="168.0" y="310.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">hoặc Vượt Tiền Đã Tích lũy</text>
+</g>
+<g>
+<rect x="683.0" y="389.0" width="258.0" height="58.0" rx="16" ry="16" fill="#BCE3FA" stroke="#1E293B" stroke-width="1.6"/>
+<text x="812.0" y="414.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">3. Cập nhật earmarked_balance</text>
+<text x="812.0" y="432.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">&amp; Ghi goal_allocations (BR10)</text>
+</g>
+<g>
+<rect x="344.0" y="389.0" width="292.0" height="58.0" rx="16" ry="16" fill="#BCE3FA" stroke="#1E293B" stroke-width="1.6"/>
+<text x="490.0" y="414.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">4. Tính ProgressPercent (%)</text>
+<text x="490.0" y="432.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">&amp; MonthlySavingTarget</text>
+</g>
+<g>
+<rect x="344.0" y="500.0" width="292.0" height="56.0" rx="16" ry="16" fill="#BCE3FA" stroke="#1E293B" stroke-width="1.6"/>
+<text x="490.0" y="524.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">5. Giữ Nguyên Net Worth</text>
+<text x="490.0" y="542.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">(Không sinh Chi tiêu giả)</text>
+</g>
+<g>
+<rect x="40.0" y="500.0" width="256.0" height="56.0" rx="16" ry="16" fill="#BCE3FA" stroke="#1E293B" stroke-width="1.6"/>
+<text x="168.0" y="524.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">6. Cập nhật Thanh Tiến độ</text>
+<text x="168.0" y="542.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">Mục tiêu &amp; Khả dụng Ví</text>
+</g>
+</svg>

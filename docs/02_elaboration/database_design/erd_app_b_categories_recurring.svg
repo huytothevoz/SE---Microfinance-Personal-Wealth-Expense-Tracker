@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1232" height="636" viewBox="0 0 1232 636">
+  <rect x="0" y="0" width="1232" height="636" fill="#FFFFFF"/>
+  <g id="connectors">
+    <path d="M 206.0 184.0 L 206.0 246.0" fill="none" stroke="#222222" stroke-width="1.2" stroke-dasharray="5,4"/>
+<line x1="211.5" y1="188.5" x2="200.5" y2="188.5" stroke="#1F2937" stroke-width="1.3"/>
+<line x1="211.5" y1="193.5" x2="200.5" y2="193.5" stroke="#1F2937" stroke-width="1.3"/>
+<line x1="206.0" y1="235.0" x2="199.8" y2="246.0" stroke="#1F2937" stroke-width="1.25"/><line x1="206.0" y1="235.0" x2="212.2" y2="246.0" stroke="#1F2937" stroke-width="1.25"/>
+<circle cx="206.0" cy="230.5" r="4.0" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.25"/>
+<path d="M 374.0 89.0 L 412.0 89.0 L 412.0 115.0 L 448.0 115.0" fill="none" stroke="#222222" stroke-width="1.2" stroke-dasharray="5,4"/>
+<line x1="378.5" y1="83.5" x2="378.5" y2="94.5" stroke="#1F2937" stroke-width="1.3"/>
+<line x1="383.5" y1="83.5" x2="383.5" y2="94.5" stroke="#1F2937" stroke-width="1.3"/>
+<line x1="437.0" y1="115.0" x2="448.0" y2="121.2" stroke="#1F2937" stroke-width="1.25"/><line x1="437.0" y1="115.0" x2="448.0" y2="108.8" stroke="#1F2937" stroke-width="1.25"/>
+<circle cx="432.5" cy="115.0" r="4.0" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.25"/>
+<path d="M 374.0 141.0 L 396.0 141.0 L 396.0 355.0 L 448.0 355.0" fill="none" stroke="#222222" stroke-width="1.2" stroke-dasharray="5,4"/>
+<line x1="378.5" y1="135.5" x2="378.5" y2="146.5" stroke="#1F2937" stroke-width="1.3"/>
+<line x1="383.5" y1="135.5" x2="383.5" y2="146.5" stroke="#1F2937" stroke-width="1.3"/>
+<line x1="437.0" y1="355.0" x2="448.0" y2="361.2" stroke="#1F2937" stroke-width="1.25"/><line x1="437.0" y1="355.0" x2="448.0" y2="348.8" stroke="#1F2937" stroke-width="1.25"/>
+<circle cx="432.5" cy="355.0" r="4.0" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.25"/>
+<path d="M 374.0 291.0 L 418.0 291.0 L 418.0 381.0 L 448.0 381.0" fill="none" stroke="#222222" stroke-width="1.2" stroke-dasharray="5,4"/>
+<line x1="378.5" y1="285.5" x2="378.5" y2="296.5" stroke="#1F2937" stroke-width="1.3"/>
+<line x1="383.5" y1="285.5" x2="383.5" y2="296.5" stroke="#1F2937" stroke-width="1.3"/>
+<line x1="437.0" y1="381.0" x2="448.0" y2="387.2" stroke="#1F2937" stroke-width="1.25"/><line x1="437.0" y1="381.0" x2="448.0" y2="374.8" stroke="#1F2937" stroke-width="1.25"/>
+<circle cx="432.5" cy="381.0" r="4.0" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.25"/>
+<path d="M 616.0 236.0 L 616.0 284.0" fill="none" stroke="#222222" stroke-width="1.2" stroke-dasharray="5,4"/>
+<line x1="621.5" y1="240.5" x2="610.5" y2="240.5" stroke="#1F2937" stroke-width="1.3"/>
+<line x1="621.5" y1="245.5" x2="610.5" y2="245.5" stroke="#1F2937" stroke-width="1.3"/>
+<line x1="616.0" y1="273.0" x2="609.8" y2="284.0" stroke="#1F2937" stroke-width="1.25"/><line x1="616.0" y1="273.0" x2="622.2" y2="284.0" stroke="#1F2937" stroke-width="1.25"/>
+<circle cx="616.0" cy="268.5" r="4.0" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.25"/>
+<path d="M 784.0 329.0 L 818.0 329.0 L 818.0 115.0 L 858.0 115.0" fill="none" stroke="#222222" stroke-width="1.2" stroke-dasharray="5,4"/>
+<line x1="788.5" y1="323.5" x2="788.5" y2="334.5" stroke="#1F2937" stroke-width="1.3"/>
+<line x1="793.5" y1="323.5" x2="793.5" y2="334.5" stroke="#1F2937" stroke-width="1.3"/>
+<line x1="847.0" y1="115.0" x2="858.0" y2="121.2" stroke="#1F2937" stroke-width="1.25"/><line x1="847.0" y1="115.0" x2="858.0" y2="108.8" stroke="#1F2937" stroke-width="1.25"/>
+<circle cx="842.5" cy="115.0" r="4.0" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.25"/>
+<path d="M 784.0 89.0 L 836.0 89.0 L 836.0 381.0 L 858.0 381.0" fill="none" stroke="#222222" stroke-width="1.2" stroke-dasharray="5,4"/>
+<line x1="788.5" y1="83.5" x2="788.5" y2="94.5" stroke="#1F2937" stroke-width="1.3"/>
+<line x1="793.5" y1="83.5" x2="793.5" y2="94.5" stroke="#1F2937" stroke-width="1.3"/>
+<line x1="847.0" y1="381.0" x2="858.0" y2="387.2" stroke="#1F2937" stroke-width="1.25"/><line x1="847.0" y1="381.0" x2="858.0" y2="374.8" stroke="#1F2937" stroke-width="1.25"/>
+<circle cx="842.5" cy="381.0" r="4.0" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.25"/>
+<path d="M 1026.0 284.0 L 1026.0 236.0" fill="none" stroke="#222222" stroke-width="1.2" stroke-dasharray="5,4"/>
+<line x1="1020.5" y1="279.5" x2="1031.5" y2="279.5" stroke="#1F2937" stroke-width="1.3"/>
+<circle cx="1026.0" cy="272.0" r="4.0" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.25"/>
+<line x1="1031.5" y1="240.5" x2="1020.5" y2="240.5" stroke="#1F2937" stroke-width="1.3"/>
+<circle cx="1026.0" cy="248.0" r="4.0" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.25"/>
+  </g>
+  <g id="tables">
+    <clipPath id="clip_1"><rect x="38" y="44" width="336" height="140" rx="8" ry="8"/></clipPath>
+<g clip-path="url(#clip_1)">
+<rect x="38" y="44" width="336" height="140" fill="#F3B376"/>
+<rect x="38" y="44" width="336" height="32" fill="#EEAA68"/>
+<rect x="38" y="76" width="336" height="26" fill="#F9CE8C"/>
+<g transform="translate(53.0,89.0)"><circle cx="-3" cy="-2" r="3.6" fill="#FDE047" stroke="#A16207" stroke-width="1.1"/><circle cx="-3" cy="-2" r="1.1" fill="#A16207"/><path d="M -0.2 0.5 L 5.2 5.8 M 3.0 3.6 L 4.8 1.9 M 4.6 5.2 L 6.3 3.5" stroke="#A16207" stroke-width="1.3" stroke-linecap="round"/></g>
+<text x="67" y="93.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#111827">id</text>
+<text x="236" y="93.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#111827">bigint(20)</text>
+<g transform="translate(53.0,115.0)"><rect x="-4.5" y="-5.5" width="9" height="11" rx="1.5" fill="#3B82F6" stroke="#1D4ED8" stroke-width="0.9"/><line x1="-2.3" y1="-2" x2="2.3" y2="-2" stroke="#FFFFFF" stroke-width="1.1"/><line x1="-2.3" y1="1.5" x2="2.3" y2="1.5" stroke="#FFFFFF" stroke-width="1.1"/></g>
+<text x="67" y="119.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#111827">email</text>
+<text x="236" y="119.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#1F2937">varchar(254)</text>
+<text x="358" y="119.8" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="800" fill="#B91C1C">U</text>
+<g transform="translate(53.0,141.0)"><rect x="-4.5" y="-5.5" width="9" height="11" rx="1.5" fill="#3B82F6" stroke="#1D4ED8" stroke-width="0.9"/><line x1="-2.3" y1="-2" x2="2.3" y2="-2" stroke="#FFFFFF" stroke-width="1.1"/><line x1="-2.3" y1="1.5" x2="2.3" y2="1.5" stroke="#FFFFFF" stroke-width="1.1"/></g>
+<text x="67" y="145.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#111827">base_currency</text>
+<text x="236" y="145.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#1F2937">char(3)</text>
+<g transform="translate(53.0,167.0)"><rect x="-4.5" y="-5.5" width="9" height="11" rx="1.5" fill="#3B82F6" stroke="#1D4ED8" stroke-width="0.9"/><line x1="-2.3" y1="-2" x2="2.3" y2="-2" stroke="#FFFFFF" stroke-width="1.1"/><line x1="-2.3" y1="1.5" x2="2.3" y2="1.5" stroke="#FFFFFF" stroke-width="1.1"/></g>
+<text x="67" y="171.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#111827">status</text>
+<text x="236" y="171.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#1F2937">varchar(16)</text>
+</g>
+<line x1="38" y1="76" x2="374" y2="76" stroke="#1F2937" stroke-width="1.2"/>
+<rect x="38" y="44" width="336" height="140" rx="8" ry="8" fill="none" stroke="#1F2937" stroke-width="1.35"/>
+<text x="206.0" y="65" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111827">users</text>
+<clipPath id="clip_2"><rect x="38" y="246" width="336" height="192" rx="8" ry="8"/></clipPath>
+<g clip-path="url(#clip_2)">
+<rect x="38" y="246" width="336" height="192" fill="#F3B376"/>
+<rect x="38" y="246" width="336" height="32" fill="#EEAA68"/>
+<rect x="38" y="278" width="336" height="26" fill="#F9CE8C"/>
+<g transform="translate(53.0,291.0)"><circle cx="-3" cy="-2" r="3.6" fill="#FDE047" stroke="#A16207" stroke-width="1.1"/><circle cx="-3" cy="-2" r="1.1" fill="#A16207"/><path d="M -0.2 0.5 L 5.2 5.8 M 3.0 3.6 L 4.8 1.9 M 4.6 5.2 L 6.3 3.5" stroke="#A16207" stroke-width="1.3" stroke-linecap="round"/></g>
+<text x="67" y="295.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#111827">id</text>
+<text x="236" y="295.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#111827">bigint(20)</text>
+<rect x="38" y="304" width="336" height="26" fill="#FFFFFF"/>
+<g transform="translate(53.0,317.0)"><path d="M 4 4 L 4 0 Q 4 -3 0 -3 L -4.5 -3" fill="none" stroke="#15803D" stroke-width="1.5" stroke-linecap="round"/><path d="M -2 -5.6 L -5.2 -3 L -2 -0.4" fill="none" stroke="#15803D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="67" y="321.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-style="italic" fill="#111827">user_id</text>
+<text x="236" y="321.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-style="italic" fill="#1F2937">bigint(20)</text>
+<g transform="translate(53.0,343.0)"><rect x="-4.5" y="-5.5" width="9" height="11" rx="1.5" fill="#3B82F6" stroke="#1D4ED8" stroke-width="0.9"/><line x1="-2.3" y1="-2" x2="2.3" y2="-2" stroke="#FFFFFF" stroke-width="1.1"/><line x1="-2.3" y1="1.5" x2="2.3" y2="1.5" stroke="#FFFFFF" stroke-width="1.1"/></g>
+<text x="67" y="347.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#111827">name</text>
+<text x="236" y="347.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#1F2937">varchar(120)</text>
+<text x="358" y="347.8" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="800" fill="#B91C1C">U</text>
+<g transform="translate(53.0,369.0)"><rect x="-4.5" y="-5.5" width="9" height="11" rx="1.5" fill="#3B82F6" stroke="#1D4ED8" stroke-width="0.9"/><line x1="-2.3" y1="-2" x2="2.3" y2="-2" stroke="#FFFFFF" stroke-width="1.1"/><line x1="-2.3" y1="1.5" x2="2.3" y2="1.5" stroke="#FFFFFF" stroke-width="1.1"/></g>
+<text x="67" y="373.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#111827">currency</text>
+<text x="236" y="373.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#1F2937">char(3)</text>
+<g transform="translate(53.0,395.0)"><rect x="-4.5" y="-5.5" width="9" height="11" rx="1.5" fill="#3B82F6" stroke="#1D4ED8" stroke-width="0.9"/><line x1="-2.3" y1="-2" x2="2.3" y2="-2" stroke="#FFFFFF" stroke-width="1.1"/><line x1="-2.3" y1="1.5" x2="2.3" y2="1.5" stroke="#FFFFFF" stroke-width="1.1"/></g>
+<text x="67" y="399.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#111827">cached_balance</text>
+<text x="236" y="399.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#1F2937">decimal(24, 8)</text>
+<g transform="translate(53.0,421.0)"><rect x="-4.5" y="-5.5" width="9" height="11" rx="1.5" fill="#3B82F6" stroke="#1D4ED8" stroke-width="0.9"/><line x1="-2.3" y1="-2" x2="2.3" y2="-2" stroke="#FFFFFF" stroke-width="1.1"/><line x1="-2.3" y1="1.5" x2="2.3" y2="1.5" stroke="#FFFFFF" stroke-width="1.1"/></g>
+<text x="67" y="425.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#111827">status</text>
+<text x="236" y="425.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#1F2937">varchar(16)</text>
+</g>
+<line x1="38" y1="278" x2="374" y2="278" stroke="#1F2937" stroke-width="1.2"/>
+<rect x="38" y="246" width="336" height="192" rx="8" ry="8" fill="none" stroke="#1F2937" stroke-width="1.35"/>
+<text x="206.0" y="267" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111827">wallets</text>
+<clipPath id="clip_3"><rect x="448" y="44" width="336" height="192" rx="8" ry="8"/></clipPath>
+<g clip-path="url(#clip_3)">
+<rect x="448" y="44" width="336" height="192" fill="#F3B376"/>
+<rect x="448" y="44" width="336" height="32" fill="#EEAA68"/>
+<rect x="448" y="76" width="336" height="26" fill="#F9CE8C"/>
+<g transform="translate(463.0,89.0)"><circle cx="-3" cy="-2" r="3.6" fill="#FDE047" stroke="#A16207" stroke-width="1.1"/><circle cx="-3" cy="-2" r="1.1" fill="#A16207"/><path d="M -0.2 0.5 L 5.2 5.8 M 3.0 3.6 L 4.8 1.9 M 4.6 5.2 L 6.3 3.5" stroke="#A16207" stroke-width="1.3" stroke-linecap="round"/></g>
+<text x="477" y="93.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#111827">id</text>
+<text x="646" y="93.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#111827">bigint(20)</text>
+<rect x="448" y="102" width="336" height="26" fill="#FFFFFF"/>
+<g transform="translate(463.0,115.0)"><path d="M 4 4 L 4 0 Q 4 -3 0 -3 L -4.5 -3" fill="none" stroke="#15803D" stroke-width="1.5" stroke-linecap="round"/><path d="M -2 -5.6 L -5.2 -3 L -2 -0.4" fill="none" stroke="#15803D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="477" y="119.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-style="italic" fill="#111827">user_id</text>
+<text x="646" y="119.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-style="italic" fill="#1F2937">bigint(20)</text>
+<g transform="translate(463.0,141.0)"><rect x="-4.5" y="-5.5" width="9" height="11" rx="1.5" fill="#3B82F6" stroke="#1D4ED8" stroke-width="0.9"/><line x1="-2.3" y1="-2" x2="2.3" y2="-2" stroke="#FFFFFF" stroke-width="1.1"/><line x1="-2.3" y1="1.5" x2="2.3" y2="1.5" stroke="#FFFFFF" stroke-width="1.1"/></g>
+<text x="477" y="145.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#111827">name</text>
+<text x="646" y="145.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#1F2937">varchar(100)</text>
+<text x="768" y="145.8" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="800" fill="#B91C1C">U</text>
+<g transform="translate(463.0,167.0)"><rect x="-4.5" y="-5.5" width="9" height="11" rx="1.5" fill="#3B82F6" stroke="#1D4ED8" stroke-width="0.9"/><line x1="-2.3" y1="-2" x2="2.3" y2="-2" stroke="#FFFFFF" stroke-width="1.1"/><line x1="-2.3" y1="1.5" x2="2.3" y2="1.5" stroke="#FFFFFF" stroke-width="1.1"/></g>
+<text x="477" y="171.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#111827">category_type</text>
+<text x="646" y="171.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#1F2937">varchar(16)</text>
+<g transform="translate(463.0,193.0)"><rect x="-4.5" y="-5.5" width="9" height="11" rx="1.5" fill="#3B82F6" stroke="#1D4ED8" stroke-width="0.9"/><line x1="-2.3" y1="-2" x2="2.3" y2="-2" stroke="#FFFFFF" stroke-width="1.1"/><line x1="-2.3" y1="1.5" x2="2.3" y2="1.5" stroke="#FFFFFF" stroke-width="1.1"/></g>
+<text x="477" y="197.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#111827">note</text>
+<text x="646" y="197.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#1F2937">varchar(500)</text>
+<rect x="762.0" y="186.0" width="13" height="14" fill="#FFFFFF" stroke="#374151" stroke-width="1"/><text x="768.5" y="197.2" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#111827">N</text>
+<g transform="translate(463.0,219.0)"><rect x="-4.5" y="-5.5" width="9" height="11" rx="1.5" fill="#3B82F6" stroke="#1D4ED8" stroke-width="0.9"/><line x1="-2.3" y1="-2" x2="2.3" y2="-2" stroke="#FFFFFF" stroke-width="1.1"/><line x1="-2.3" y1="1.5" x2="2.3" y2="1.5" stroke="#FFFFFF" stroke-width="1.1"/></g>
+<text x="477" y="223.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#111827">archived_at</text>
+<text x="646" y="223.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#1F2937">timestamp</text>
+<rect x="762.0" y="212.0" width="13" height="14" fill="#FFFFFF" stroke="#374151" stroke-width="1"/><text x="768.5" y="223.2" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#111827">N</text>
+</g>
+<line x1="448" y1="76" x2="784" y2="76" stroke="#1F2937" stroke-width="1.2"/>
+<rect x="448" y="44" width="336" height="192" rx="8" ry="8" fill="none" stroke="#1F2937" stroke-width="1.35"/>
+<text x="616.0" y="65" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111827">categories</text>
+<clipPath id="clip_4"><rect x="448" y="284" width="336" height="322" rx="8" ry="8"/></clipPath>
+<g clip-path="url(#clip_4)">
+<rect x="448" y="284" width="336" height="322" fill="#F3B376"/>
+<rect x="448" y="284" width="336" height="32" fill="#EEAA68"/>
+<rect x="448" y="316" width="336" height="26" fill="#F9CE8C"/>
+<g transform="translate(463.0,329.0)"><circle cx="-3" cy="-2" r="3.6" fill="#FDE047" stroke="#A16207" stroke-width="1.1"/><circle cx="-3" cy="-2" r="1.1" fill="#A16207"/><path d="M -0.2 0.5 L 5.2 5.8 M 3.0 3.6 L 4.8 1.9 M 4.6 5.2 L 6.3 3.5" stroke="#A16207" stroke-width="1.3" stroke-linecap="round"/></g>
+<text x="477" y="333.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#111827">id</text>
+<text x="646" y="333.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#111827">bigint(20)</text>
+<rect x="448" y="342" width="336" height="26" fill="#FFFFFF"/>
+<g transform="translate(463.0,355.0)"><path d="M 4 4 L 4 0 Q 4 -3 0 -3 L -4.5 -3" fill="none" stroke="#15803D" stroke-width="1.5" stroke-linecap="round"/><path d="M -2 -5.6 L -5.2 -3 L -2 -0.4" fill="none" stroke="#15803D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="477" y="359.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-style="italic" fill="#111827">user_id</text>
+<text x="646" y="359.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-style="italic" fill="#1F2937">bigint(20)</text>
+<rect x="448" y="368" width="336" height="26" fill="#FFFFFF"/>
+<g transform="translate(463.0,381.0)"><path d="M 4 4 L 4 0 Q 4 -3 0 -3 L -4.5 -3" fill="none" stroke="#15803D" stroke-width="1.5" stroke-linecap="round"/><path d="M -2 -5.6 L -5.2 -3 L -2 -0.4" fill="none" stroke="#15803D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="477" y="385.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-style="italic" fill="#111827">wallet_id</text>
+<text x="646" y="385.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-style="italic" fill="#1F2937">bigint(20)</text>
+<rect x="448" y="394" width="336" height="26" fill="#FFFFFF"/>
+<g transform="translate(463.0,407.0)"><path d="M 4 4 L 4 0 Q 4 -3 0 -3 L -4.5 -3" fill="none" stroke="#15803D" stroke-width="1.5" stroke-linecap="round"/><path d="M -2 -5.6 L -5.2 -3 L -2 -0.4" fill="none" stroke="#15803D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="477" y="411.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-style="italic" fill="#111827">category_id</text>
+<text x="646" y="411.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-style="italic" fill="#1F2937">bigint(20)</text>
+<g transform="translate(463.0,433.0)"><rect x="-4.5" y="-5.5" width="9" height="11" rx="1.5" fill="#3B82F6" stroke="#1D4ED8" stroke-width="0.9"/><line x1="-2.3" y1="-2" x2="2.3" y2="-2" stroke="#FFFFFF" stroke-width="1.1"/><line x1="-2.3" y1="1.5" x2="2.3" y2="1.5" stroke="#FFFFFF" stroke-width="1.1"/></g>
+<text x="477" y="437.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#111827">name</text>
+<text x="646" y="437.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#1F2937">varchar(160)</text>
+<g transform="translate(463.0,459.0)"><rect x="-4.5" y="-5.5" width="9" height="11" rx="1.5" fill="#3B82F6" stroke="#1D4ED8" stroke-width="0.9"/><line x1="-2.3" y1="-2" x2="2.3" y2="-2" stroke="#FFFFFF" stroke-width="1.1"/><line x1="-2.3" y1="1.5" x2="2.3" y2="1.5" stroke="#FFFFFF" stroke-width="1.1"/></g>
+<text x="477" y="463.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#111827">amount</text>
+<text x="646" y="463.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#1F2937">decimal(24, 8)</text>
+<g transform="translate(463.0,485.0)"><rect x="-4.5" y="-5.5" width="9" height="11" rx="1.5" fill="#3B82F6" stroke="#1D4ED8" stroke-width="0.9"/><line x1="-2.3" y1="-2" x2="2.3" y2="-2" stroke="#FFFFFF" stroke-width="1.1"/><line x1="-2.3" y1="1.5" x2="2.3" y2="1.5" stroke="#FFFFFF" stroke-width="1.1"/></g>
+<text x="477" y="489.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#111827">frequency</text>
+<text x="646" y="489.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#1F2937">varchar(16)</text>
+<g transform="translate(463.0,511.0)"><rect x="-4.5" y="-5.5" width="9" height="11" rx="1.5" fill="#3B82F6" stroke="#1D4ED8" stroke-width="0.9"/><line x1="-2.3" y1="-2" x2="2.3" y2="-2" stroke="#FFFFFF" stroke-width="1.1"/><line x1="-2.3" y1="1.5" x2="2.3" y2="1.5" stroke="#FFFFFF" stroke-width="1.1"/></g>
+<text x="477" y="515.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#111827">day_of_month</text>
+<text x="646" y="515.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#1F2937">tinyint(4)</text>
+<g transform="translate(463.0,537.0)"><rect x="-4.5" y="-5.5" width="9" height="11" rx="1.5" fill="#3B82F6" stroke="#1D4ED8" stroke-width="0.9"/><line x1="-2.3" y1="-2" x2="2.3" y2="-2" stroke="#FFFFFF" stroke-width="1.1"/><line x1="-2.3" y1="1.5" x2="2.3" y2="1.5" stroke="#FFFFFF" stroke-width="1.1"/></g>
+<text x="477" y="541.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#111827">next_due_date</text>
+<text x="646" y="541.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#1F2937">date</text>
+<g transform="translate(463.0,563.0)"><rect x="-4.5" y="-5.5" width="9" height="11" rx="1.5" fill="#3B82F6" stroke="#1D4ED8" stroke-width="0.9"/><line x1="-2.3" y1="-2" x2="2.3" y2="-2" stroke="#FFFFFF" stroke-width="1.1"/><line x1="-2.3" y1="1.5" x2="2.3" y2="1.5" stroke="#FFFFFF" stroke-width="1.1"/></g>
+<text x="477" y="567.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#111827">execution_mode</text>
+<text x="646" y="567.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#1F2937">varchar(20)</text>
+<g transform="translate(463.0,589.0)"><rect x="-4.5" y="-5.5" width="9" height="11" rx="1.5" fill="#3B82F6" stroke="#1D4ED8" stroke-width="0.9"/><line x1="-2.3" y1="-2" x2="2.3" y2="-2" stroke="#FFFFFF" stroke-width="1.1"/><line x1="-2.3" y1="1.5" x2="2.3" y2="1.5" stroke="#FFFFFF" stroke-width="1.1"/></g>
+<text x="477" y="593.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#111827">status</text>
+<text x="646" y="593.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#1F2937">varchar(16)</text>
+</g>
+<line x1="448" y1="316" x2="784" y2="316" stroke="#1F2937" stroke-width="1.2"/>
+<rect x="448" y="284" width="336" height="322" rx="8" ry="8" fill="none" stroke="#1F2937" stroke-width="1.35"/>
+<text x="616.0" y="305" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111827">recurring_schedules</text>
+<clipPath id="clip_5"><rect x="858" y="44" width="336" height="192" rx="8" ry="8"/></clipPath>
+<g clip-path="url(#clip_5)">
+<rect x="858" y="44" width="336" height="192" fill="#F3B376"/>
+<rect x="858" y="44" width="336" height="32" fill="#EEAA68"/>
+<rect x="858" y="76" width="336" height="26" fill="#F9CE8C"/>
+<g transform="translate(873.0,89.0)"><circle cx="-3" cy="-2" r="3.6" fill="#FDE047" stroke="#A16207" stroke-width="1.1"/><circle cx="-3" cy="-2" r="1.1" fill="#A16207"/><path d="M -0.2 0.5 L 5.2 5.8 M 3.0 3.6 L 4.8 1.9 M 4.6 5.2 L 6.3 3.5" stroke="#A16207" stroke-width="1.3" stroke-linecap="round"/></g>
+<text x="887" y="93.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#111827">id</text>
+<text x="1056" y="93.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#111827">bigint(20)</text>
+<rect x="858" y="102" width="336" height="26" fill="#FFFFFF"/>
+<g transform="translate(873.0,115.0)"><path d="M 4 4 L 4 0 Q 4 -3 0 -3 L -4.5 -3" fill="none" stroke="#15803D" stroke-width="1.5" stroke-linecap="round"/><path d="M -2 -5.6 L -5.2 -3 L -2 -0.4" fill="none" stroke="#15803D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="887" y="119.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-style="italic" fill="#111827">recurring_schedule_id</text>
+<text x="1056" y="119.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-style="italic" fill="#1F2937">bigint(20)</text>
+<rect x="858" y="128" width="336" height="26" fill="#FFFFFF"/>
+<g transform="translate(873.0,141.0)"><path d="M 4 4 L 4 0 Q 4 -3 0 -3 L -4.5 -3" fill="none" stroke="#15803D" stroke-width="1.5" stroke-linecap="round"/><path d="M -2 -5.6 L -5.2 -3 L -2 -0.4" fill="none" stroke="#15803D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="887" y="145.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-style="italic" fill="#111827">transaction_id</text>
+<text x="1056" y="145.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-style="italic" fill="#1F2937">bigint(20)</text>
+<rect x="1172.0" y="134.0" width="13" height="14" fill="#FFFFFF" stroke="#374151" stroke-width="1"/><text x="1178.5" y="145.2" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#111827">N</text>
+<g transform="translate(873.0,167.0)"><rect x="-4.5" y="-5.5" width="9" height="11" rx="1.5" fill="#3B82F6" stroke="#1D4ED8" stroke-width="0.9"/><line x1="-2.3" y1="-2" x2="2.3" y2="-2" stroke="#FFFFFF" stroke-width="1.1"/><line x1="-2.3" y1="1.5" x2="2.3" y2="1.5" stroke="#FFFFFF" stroke-width="1.1"/></g>
+<text x="887" y="171.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#111827">due_date</text>
+<text x="1056" y="171.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#1F2937">date</text>
+<text x="1178" y="171.8" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="800" fill="#B91C1C">U</text>
+<g transform="translate(873.0,193.0)"><rect x="-4.5" y="-5.5" width="9" height="11" rx="1.5" fill="#3B82F6" stroke="#1D4ED8" stroke-width="0.9"/><line x1="-2.3" y1="-2" x2="2.3" y2="-2" stroke="#FFFFFF" stroke-width="1.1"/><line x1="-2.3" y1="1.5" x2="2.3" y2="1.5" stroke="#FFFFFF" stroke-width="1.1"/></g>
+<text x="887" y="197.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#111827">status</text>
+<text x="1056" y="197.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#1F2937">varchar(16)</text>
+<g transform="translate(873.0,219.0)"><rect x="-4.5" y="-5.5" width="9" height="11" rx="1.5" fill="#3B82F6" stroke="#1D4ED8" stroke-width="0.9"/><line x1="-2.3" y1="-2" x2="2.3" y2="-2" stroke="#FFFFFF" stroke-width="1.1"/><line x1="-2.3" y1="1.5" x2="2.3" y2="1.5" stroke="#FFFFFF" stroke-width="1.1"/></g>
+<text x="887" y="223.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#111827">executed_at</text>
+<text x="1056" y="223.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#1F2937">datetime</text>
+<rect x="1172.0" y="212.0" width="13" height="14" fill="#FFFFFF" stroke="#374151" stroke-width="1"/><text x="1178.5" y="223.2" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#111827">N</text>
+</g>
+<line x1="858" y1="76" x2="1194" y2="76" stroke="#1F2937" stroke-width="1.2"/>
+<rect x="858" y="44" width="336" height="192" rx="8" ry="8" fill="none" stroke="#1F2937" stroke-width="1.35"/>
+<text x="1026.0" y="65" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111827">recurring_executions</text>
+<clipPath id="clip_6"><rect x="858" y="284" width="336" height="218" rx="8" ry="8"/></clipPath>
+<g clip-path="url(#clip_6)">
+<rect x="858" y="284" width="336" height="218" fill="#F3B376"/>
+<rect x="858" y="284" width="336" height="32" fill="#EEAA68"/>
+<rect x="858" y="316" width="336" height="26" fill="#F9CE8C"/>
+<g transform="translate(873.0,329.0)"><circle cx="-3" cy="-2" r="3.6" fill="#FDE047" stroke="#A16207" stroke-width="1.1"/><circle cx="-3" cy="-2" r="1.1" fill="#A16207"/><path d="M -0.2 0.5 L 5.2 5.8 M 3.0 3.6 L 4.8 1.9 M 4.6 5.2 L 6.3 3.5" stroke="#A16207" stroke-width="1.3" stroke-linecap="round"/></g>
+<text x="887" y="333.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#111827">id</text>
+<text x="1056" y="333.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#111827">bigint(20)</text>
+<rect x="858" y="342" width="336" height="26" fill="#FFFFFF"/>
+<g transform="translate(873.0,355.0)"><path d="M 4 4 L 4 0 Q 4 -3 0 -3 L -4.5 -3" fill="none" stroke="#15803D" stroke-width="1.5" stroke-linecap="round"/><path d="M -2 -5.6 L -5.2 -3 L -2 -0.4" fill="none" stroke="#15803D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="887" y="359.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-style="italic" fill="#111827">user_id</text>
+<text x="1056" y="359.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-style="italic" fill="#1F2937">bigint(20)</text>
+<rect x="858" y="368" width="336" height="26" fill="#FFFFFF"/>
+<g transform="translate(873.0,381.0)"><path d="M 4 4 L 4 0 Q 4 -3 0 -3 L -4.5 -3" fill="none" stroke="#15803D" stroke-width="1.5" stroke-linecap="round"/><path d="M -2 -5.6 L -5.2 -3 L -2 -0.4" fill="none" stroke="#15803D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="887" y="385.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-style="italic" fill="#111827">category_id</text>
+<text x="1056" y="385.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-style="italic" fill="#1F2937">bigint(20)</text>
+<rect x="1172.0" y="374.0" width="13" height="14" fill="#FFFFFF" stroke="#374151" stroke-width="1"/><text x="1178.5" y="385.2" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#111827">N</text>
+<g transform="translate(873.0,407.0)"><rect x="-4.5" y="-5.5" width="9" height="11" rx="1.5" fill="#3B82F6" stroke="#1D4ED8" stroke-width="0.9"/><line x1="-2.3" y1="-2" x2="2.3" y2="-2" stroke="#FFFFFF" stroke-width="1.1"/><line x1="-2.3" y1="1.5" x2="2.3" y2="1.5" stroke="#FFFFFF" stroke-width="1.1"/></g>
+<text x="887" y="411.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#111827">transaction_type</text>
+<text x="1056" y="411.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#1F2937">varchar(24)</text>
+<g transform="translate(873.0,433.0)"><rect x="-4.5" y="-5.5" width="9" height="11" rx="1.5" fill="#3B82F6" stroke="#1D4ED8" stroke-width="0.9"/><line x1="-2.3" y1="-2" x2="2.3" y2="-2" stroke="#FFFFFF" stroke-width="1.1"/><line x1="-2.3" y1="1.5" x2="2.3" y2="1.5" stroke="#FFFFFF" stroke-width="1.1"/></g>
+<text x="887" y="437.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#111827">amount</text>
+<text x="1056" y="437.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#1F2937">decimal(24, 8)</text>
+<g transform="translate(873.0,459.0)"><rect x="-4.5" y="-5.5" width="9" height="11" rx="1.5" fill="#3B82F6" stroke="#1D4ED8" stroke-width="0.9"/><line x1="-2.3" y1="-2" x2="2.3" y2="-2" stroke="#FFFFFF" stroke-width="1.1"/><line x1="-2.3" y1="1.5" x2="2.3" y2="1.5" stroke="#FFFFFF" stroke-width="1.1"/></g>
+<text x="887" y="463.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#111827">occurred_on</text>
+<text x="1056" y="463.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#1F2937">date</text>
+<g transform="translate(873.0,485.0)"><rect x="-4.5" y="-5.5" width="9" height="11" rx="1.5" fill="#3B82F6" stroke="#1D4ED8" stroke-width="0.9"/><line x1="-2.3" y1="-2" x2="2.3" y2="-2" stroke="#FFFFFF" stroke-width="1.1"/><line x1="-2.3" y1="1.5" x2="2.3" y2="1.5" stroke="#FFFFFF" stroke-width="1.1"/></g>
+<text x="887" y="489.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#111827">status</text>
+<text x="1056" y="489.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#1F2937">varchar(16)</text>
+</g>
+<line x1="858" y1="316" x2="1194" y2="316" stroke="#1F2937" stroke-width="1.2"/>
+<rect x="858" y="284" width="336" height="218" rx="8" ry="8" fill="none" stroke="#1F2937" stroke-width="1.35"/>
+<text x="1026.0" y="305" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111827">financial_transactions</text>
+  </g>
+</svg>

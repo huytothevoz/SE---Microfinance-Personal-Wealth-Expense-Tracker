@@ -12,6 +12,17 @@ source/backend/storage/
 source/backend/vendor/
 __pycache__/
 *.pyc
+.pytest_cache/
+
+# OS & Microsoft Office temporary lock files
+~$*
+.DS_Store
+Thumbs.db
 
 # Test artifacts
 source/tests/**/downloads/
+
+# Workspace Skills & Local Tools (phục vụ slash commands IDE & checklist cá nhân, không push remote)
+.agents/
+local/
+AGENTS.md

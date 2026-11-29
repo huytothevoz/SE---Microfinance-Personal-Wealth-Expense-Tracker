@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 560" width="980" height="560" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#1E293B"/>
+    </marker>
+  </defs>
+  <rect width="980" height="560" fill="#FFFFFF"/>
+
+  <!-- Outer Clean Frame -->
+  <rect x="16" y="14" width="948" height="532" rx="6" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="16" y="14" width="948" height="44" rx="6" fill="#E2E8F0" stroke="#1E293B" stroke-width="1.8"/>
+  <text x="490" y="42" text-anchor="middle" font-size="16.5" font-weight="700" fill="#0F172A">Sơ đồ Ngữ cảnh Hệ thống (System Context Diagram — WealthFlow)</text>
+
+  <!-- Central System Box -->
+  <rect x="334" y="168" width="312" height="236" rx="8" fill="#7CCDF4" stroke="#111827" stroke-width="2.0"/>
+  <line x1="334" y1="220" x2="646" y2="220" stroke="#111827" stroke-width="1.4"/>
+  <text x="490" y="191" text-anchor="middle" font-size="13.5" fill="#111827">&lt;&lt;System&gt;&gt;</text>
+  <text x="490" y="211" text-anchor="middle" font-size="16.5" font-weight="700" fill="#111827">Hệ thống WealthFlow</text>
+  <text x="490" y="252" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">• Sổ cái Kép Đa tiền tệ &amp; Reversal</text>
+  <text x="490" y="280" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">• Ngân sách Jump-Over-Yellow</text>
+  <text x="490" y="308" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">• Tín dụng Vi mô Tách Gốc – Lãi</text>
+  <text x="490" y="336" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">• Vàng WAC &amp; Tài sản ròng Net Worth</text>
+  <text x="490" y="364" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1E293B">(PHP 8.2 BCE+D · MySQL InnoDB)</text>
+
+  <!-- Left Top: Personal User A01 -->
+  <rect x="40" y="106" width="210" height="106" rx="4" fill="#F9CE8C" stroke="#111827" stroke-width="1.6"/>
+  <text x="145" y="132" text-anchor="middle" font-size="13" fill="#111827">&lt;&lt;Actor A01&gt;&gt;</text>
+  <text x="145" y="154" text-anchor="middle" font-size="15.5" font-weight="700" fill="#111827">Người dùng Cá nhân</text>
+  <text x="145" y="178" text-anchor="middle" font-size="13.2" fill="#1E293B">Quản lý Ví, Sổ cái, Ngân sách,</text>
+  <text x="145" y="196" text-anchor="middle" font-size="13.2" fill="#1E293B">Vay vi mô, Vàng &amp; Mục tiêu</text>
+
+  <!-- Left Bottom: System Admin A02 -->
+  <rect x="40" y="352" width="210" height="106" rx="4" fill="#F9CE8C" stroke="#111827" stroke-width="1.6"/>
+  <text x="145" y="378" text-anchor="middle" font-size="13" fill="#111827">&lt;&lt;Actor A02&gt;&gt;</text>
+  <text x="145" y="400" text-anchor="middle" font-size="15.5" font-weight="700" fill="#111827">Quản trị viên Hệ thống</text>
+  <text x="145" y="424" text-anchor="middle" font-size="13.2" fill="#1E293B">Thống kê vĩ mô, Khóa User,</text>
+  <text x="145" y="442" text-anchor="middle" font-size="13.2" fill="#1E293B">Broadcast (Chặn 403 Sổ cá nhân)</text>
+
+  <!-- Right Top: Vietcombank FX API A03 -->
+  <rect x="730" y="106" width="208" height="106" rx="4" fill="#E2E8F0" stroke="#111827" stroke-width="1.6"/>
+  <text x="834" y="132" text-anchor="middle" font-size="13" fill="#111827">&lt;&lt;External API A03&gt;&gt;</text>
+  <text x="834" y="154" text-anchor="middle" font-size="15.5" font-weight="700" fill="#111827">Dịch vụ Tỷ giá VCB</text>
+  <text x="834" y="178" text-anchor="middle" font-size="13.2" fill="#1E293B">Cung cấp tỷ giá USD/EUR</text>
+  <text x="834" y="196" text-anchor="middle" font-size="13.2" fill="#1E293B">chốt cứng fx_rate_snapshot</text>
+
+  <!-- Right Bottom: Background CLI Workers SYS01-03 -->
+  <rect x="730" y="352" width="208" height="106" rx="4" fill="#E2E8F0" stroke="#111827" stroke-width="1.6"/>
+  <text x="834" y="378" text-anchor="middle" font-size="13" fill="#111827">&lt;&lt;Scheduler SYS01–03&gt;&gt;</text>
+  <text x="834" y="400" text-anchor="middle" font-size="15.5" font-weight="700" fill="#111827">Bộ Lập lịch Tác vụ Nền</text>
+  <text x="834" y="424" text-anchor="middle" font-size="13.2" fill="#1E293B">Quét Định kỳ 00:05 (BR09) &amp;</text>
+  <text x="834" y="442" text-anchor="middle" font-size="13.2" fill="#1E293B">Chụp Net Worth 23:59</text>
+
+  <!-- Orthogonal Context Arrows -->
+  <path d="M 250 159 L 292 159 L 292 246 L 334 246" fill="none" stroke="#1E293B" stroke-width="1.7" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text x="292" y="92" text-anchor="middle" font-size="13.2" font-weight="700" fill="#0F172A">HTTPS JSON + JWT</text>
+
+  <path d="M 250 405 L 292 405 L 292 332 L 334 332" fill="none" stroke="#1E293B" stroke-width="1.7" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text x="292" y="482" text-anchor="middle" font-size="13.2" font-weight="700" fill="#0F172A">RBAC Admin API</text>
+
+  <path d="M 730 159 L 688 159 L 688 246 L 646 246" fill="none" stroke="#1E293B" stroke-width="1.7" marker-end="url(#arr)"/>
+  <text x="688" y="92" text-anchor="middle" font-size="13.2" font-weight="700" fill="#0F172A">XML / JSON FX</text>
+
+  <path d="M 730 405 L 688 405 L 688 332 L 646 332" fill="none" stroke="#1E293B" stroke-width="1.7" marker-end="url(#arr)"/>
+  <text x="688" y="482" text-anchor="middle" font-size="13.2" font-weight="700" fill="#0F172A">CLI Cron Trigger</text>
+</svg>

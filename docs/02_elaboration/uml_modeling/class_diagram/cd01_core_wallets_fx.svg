@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1398" height="706" viewBox="0 0 1398 706">
+  <rect x="0" y="0" width="1398" height="706" fill="#FFFFFF"/>
+  <g id="relationships">
+    <path d="M 428.0 118.0 L 526.0 118.0" fill="none" stroke="#111111" stroke-width="1.2"/>
+<polyline points="515.5,113.0 526.0,118.0 515.5,123.0" fill="none" stroke="#111111" stroke-width="1.25"/>
+<text x="477.0" y="108.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">delegates</text>
+<path d="M 731.0 252.0 L 731.0 334.0" fill="none" stroke="#111111" stroke-width="1.2"/>
+<polyline points="736.0,323.5 731.0,334.0 726.0,323.5" fill="none" stroke="#111111" stroke-width="1.25"/>
+<text x="784.0" y="304.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">locks &amp; persists</text>
+<path d="M 526.0 210.0 L 476.0 210.0 L 476.0 368.0 L 428.0 368.0" fill="none" stroke="#111111" stroke-width="1.2"/>
+<polyline points="438.5,373.0 428.0,368.0 438.5,363.0" fill="none" stroke="#111111" stroke-width="1.25"/>
+<text x="476.0" y="198.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">queries FX</text>
+<path d="M 233.0 456.0 L 233.0 534.0" fill="none" stroke="#111111" stroke-width="1.2"/>
+<polyline points="238.0,523.5 233.0,534.0 228.0,523.5" fill="none" stroke="#111111" stroke-width="1.25"/>
+<text x="282.0" y="510.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">fetches XML</text>
+<path d="M 936.0 456.0 L 984.0 456.0 L 984.0 316.0 L 1034.0 316.0" fill="none" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4"/>
+<polyline points="1023.5,311.0 1034.0,316.0 1023.5,321.0" fill="none" stroke="#111111" stroke-width="1.25"/>
+<text x="984.0" y="474.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">hydrates</text>
+  </g>
+  <g id="classes">
+    <rect x="38" y="44" width="390" height="148" fill="#7CCDF4" stroke="#111111" stroke-width="1.25"/>
+<text x="233.0" y="61" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">&lt;&lt;Controller&gt;&gt;</text>
+<text x="233.0" y="80" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111111">WalletController</text>
+<line x1="38" y1="88" x2="428" y2="88" stroke="#111111" stroke-width="1.15"/>
+<text x="47" y="111.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+list(req : Request) : JsonResponse</text>
+<text x="47" y="133.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+create(req : Request) : JsonResponse</text>
+<text x="47" y="155.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+adjustBalance(id : int, req : Request) : JsonResponse</text>
+<text x="47" y="177.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+archive(id : int, req : Request) : JsonResponse</text>
+<rect x="38" y="292" width="390" height="164" fill="#7CCDF4" stroke="#111111" stroke-width="1.25"/>
+<text x="233.0" y="309" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">&lt;&lt;Service&gt;&gt;</text>
+<text x="233.0" y="328" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111111">ExchangeRateService</text>
+<line x1="38" y1="336" x2="428" y2="336" stroke="#111111" stroke-width="1.15"/>
+<text x="47" y="359.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-pdo : PDO</text>
+<text x="47" y="381.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-provider : VietcombankRateProvider</text>
+<line x1="38" y1="396" x2="428" y2="396" stroke="#111111" stroke-width="1.15"/>
+<text x="47" y="419.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+getSnapshotRate(from : string, to : string) : string</text>
+<text x="47" y="441.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+syncLatestRates() : int</text>
+<rect x="38" y="534" width="390" height="142" fill="#7CCDF4" stroke="#111111" stroke-width="1.25"/>
+<text x="233.0" y="551" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">&lt;&lt;Service&gt;&gt;</text>
+<text x="233.0" y="570" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111111">VietcombankRateProvider</text>
+<line x1="38" y1="578" x2="428" y2="578" stroke="#111111" stroke-width="1.15"/>
+<text x="47" y="601.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-endpointUrl : string</text>
+<text x="47" y="623.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-timeoutSeconds : int</text>
+<line x1="38" y1="638" x2="428" y2="638" stroke="#111111" stroke-width="1.15"/>
+<text x="47" y="661.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+fetchDailyRates() : array</text>
+<rect x="526" y="44" width="410" height="208" fill="#7CCDF4" stroke="#111111" stroke-width="1.25"/>
+<text x="731.0" y="61" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">&lt;&lt;Service&gt;&gt;</text>
+<text x="731.0" y="80" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111111">WalletService</text>
+<line x1="526" y1="88" x2="936" y2="88" stroke="#111111" stroke-width="1.15"/>
+<text x="535" y="111.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-walletDao : WalletDAO</text>
+<text x="535" y="133.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-ledgerService : LedgerService</text>
+<text x="535" y="155.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-fxService : ExchangeRateService</text>
+<line x1="526" y1="170" x2="936" y2="170" stroke="#111111" stroke-width="1.15"/>
+<text x="535" y="193.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+createWithOpeningEquity(userId : int, dto : array) : array</text>
+<text x="535" y="215.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+adjustReconciliation(walletId : int, delta : string) : array</text>
+<text x="535" y="237.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+archiveWallet(walletId : int, userId : int) : void</text>
+<rect x="526" y="334" width="410" height="164" fill="#7CCDF4" stroke="#111111" stroke-width="1.25"/>
+<text x="731.0" y="351" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">&lt;&lt;DAO&gt;&gt;</text>
+<text x="731.0" y="370" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111111">WalletDAO</text>
+<line x1="526" y1="378" x2="936" y2="378" stroke="#111111" stroke-width="1.15"/>
+<text x="535" y="401.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-pdo : PDO</text>
+<line x1="526" y1="416" x2="936" y2="416" stroke="#111111" stroke-width="1.15"/>
+<text x="535" y="439.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+findByIdForUpdate(id : int, userId : int) : ?array</text>
+<text x="535" y="461.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+insertWallet(data : array) : int</text>
+<text x="535" y="483.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+updateCachedBalance(id : int, newBal : string) : void</text>
+<rect x="1034" y="176" width="326" height="274" fill="#7CCDF4" stroke="#111111" stroke-width="1.25"/>
+<text x="1197.0" y="193" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">&lt;&lt;Entity&gt;&gt;</text>
+<text x="1197.0" y="212" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111111">Wallet</text>
+<line x1="1034" y1="220" x2="1360" y2="220" stroke="#111111" stroke-width="1.15"/>
+<text x="1043" y="243.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-id : int</text>
+<text x="1043" y="265.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-userId : int</text>
+<text x="1043" y="287.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-walletType : string</text>
+<text x="1043" y="309.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-currency : string</text>
+<text x="1043" y="331.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-cachedBalance : string</text>
+<text x="1043" y="353.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-earmarkedBalance : string</text>
+<text x="1043" y="375.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">-status : string</text>
+<line x1="1034" y1="390" x2="1360" y2="390" stroke="#111111" stroke-width="1.15"/>
+<text x="1043" y="413.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+getAvailableBalance() : string</text>
+<text x="1043" y="435.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#111111">+canArchive() : bool</text>
+  </g>
+</svg>

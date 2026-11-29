@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 560" width="980" height="560" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <filter id="shadow" x="-4%" y="-4%" width="108%" height="110%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0F172A" flood-opacity="0.10"/>
+    </filter>
+    <marker id="uml-arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10" fill="none" stroke="#1E3A8A" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="uml-arrow-red" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10" fill="none" stroke="#BE123C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect width="980" height="560" fill="#FFFFFF"/>
+  <rect x="148" y="14" width="684" height="532" rx="8" fill="#FCFDFF" stroke="#1E293B" stroke-width="2.4"/>
+  <rect x="148" y="14" width="684" height="46" rx="8" fill="#E2E8F0" stroke="#1E293B" stroke-width="2.4"/>
+  <text x="490" y="43" text-anchor="middle" fill="#0F172A" font-size="17" font-weight="700">Phụ lục D — Kiểm toán Đối soát Sổ cái &amp; Xuất CSV An toàn (UC10)</text>
+
+  <line x1="90" y1="288" x2="126" y2="288" stroke="#1B4F72" stroke-width="2.5"/>
+<line x1="126" y1="142" x2="126" y2="434" stroke="#1B4F72" stroke-width="2.4"/>
+<line x1="126" y1="142" x2="172" y2="142" stroke="#1565C0" stroke-width="2.3"/>
+<line x1="126" y1="288" x2="172" y2="288" stroke="#BE123C" stroke-width="2.5"/>
+<line x1="126" y1="434" x2="172" y2="434" stroke="#BE123C" stroke-width="2.5"/>
+  <g><line x1="436.0" y1="142.0" x2="544.0" y2="142.0" stroke="#1E3A8A" stroke-width="2.1" stroke-dasharray="6,4" marker-end="url(#uml-arrow)"/><rect x="447.0" y="128.0" width="86" height="21" rx="5" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="1.1"/><text x="490.0" y="143.0" text-anchor="middle" fill="#1E3A8A" font-size="13.5" font-weight="700">«include»</text></g>
+<g><line x1="436.0" y1="288.0" x2="544.0" y2="288.0" stroke="#BE123C" stroke-width="2.1" stroke-dasharray="6,4" marker-end="url(#uml-arrow-red)"/><rect x="447.0" y="274.0" width="86" height="21" rx="5" fill="#FFFFFF" stroke="#BE123C" stroke-width="1.1"/><text x="490.0" y="289.0" text-anchor="middle" fill="#BE123C" font-size="13.5" font-weight="700">«include»</text></g>
+<g><line x1="676.0" y1="250.0" x2="676.0" y2="180.0" stroke="#1E3A8A" stroke-width="2.1" stroke-dasharray="6,4" marker-end="url(#uml-arrow)"/><rect x="695.0" y="201.0" width="86" height="21" rx="5" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="1.1"/><text x="738.0" y="216.0" text-anchor="middle" fill="#1E3A8A" font-size="13.5" font-weight="700">«include»</text></g>
+<g><line x1="436.0" y1="434.0" x2="544.0" y2="434.0" stroke="#BE123C" stroke-width="2.1" stroke-dasharray="6,4" marker-end="url(#uml-arrow-red)"/><rect x="447.0" y="420.0" width="86" height="21" rx="5" fill="#FFFFFF" stroke="#BE123C" stroke-width="1.1"/><text x="490.0" y="435.0" text-anchor="middle" fill="#BE123C" font-size="13.5" font-weight="700">«include»</text></g>
+  <g filter="url(#shadow)"><ellipse cx="304" cy="142" rx="132" ry="38" fill="#CFE8FC" stroke="#1565C0" stroke-width="2.4"/><text x="304" y="137.5" text-anchor="middle" fill="#0D3B66" font-size="15.2" font-weight="700">Tra cứu &amp; Lọc Đa tiêu chí</text><text x="304" y="157.5" text-anchor="middle" fill="#0F172A" font-size="13.8" font-weight="600">Lịch sử Bút toán Kép</text></g>
+<g filter="url(#shadow)"><ellipse cx="676" cy="142" rx="132" ry="38" fill="#EEF7FF" stroke="#1E6091" stroke-width="2.1" stroke-dasharray="6,4"/><text x="676" y="137.5" text-anchor="middle" fill="#155E75" font-size="15.2" font-weight="700">Loại trừ Chứng từ Nháp</text><text x="676" y="157.5" text-anchor="middle" fill="#334155" font-size="13.8" font-weight="600">DRAFT khỏi Báo cáo (BR14)</text></g>
+<g filter="url(#shadow)"><ellipse cx="304" cy="288" rx="132" ry="38" fill="#FFF1F2" stroke="#BE123C" stroke-width="2.5"/><text x="304" y="283.5" text-anchor="middle" fill="#881337" font-size="15.2" font-weight="700">UC10: Kiểm toán Đối soát</text><text x="304" y="303.5" text-anchor="middle" fill="#1E293B" font-size="13.8" font-weight="600">Trial Balance &amp; Số dư Ví</text></g>
+<g filter="url(#shadow)"><ellipse cx="676" cy="288" rx="132" ry="38" fill="#EEF7FF" stroke="#1E6091" stroke-width="2.1" stroke-dasharray="6,4"/><text x="676" y="283.5" text-anchor="middle" fill="#155E75" font-size="15.2" font-weight="700">Kiểm định Độc lập</text><text x="676" y="303.5" text-anchor="middle" fill="#334155" font-size="13.8" font-weight="600">ΣDebit == ΣCredit (BR01)</text></g>
+<g filter="url(#shadow)"><ellipse cx="304" cy="434" rx="132" ry="38" fill="#FFF1F2" stroke="#BE123C" stroke-width="2.5"/><text x="304" y="429.5" text-anchor="middle" fill="#881337" font-size="15.2" font-weight="700">Xuất Sao kê CSV</text><text x="304" y="449.5" text-anchor="middle" fill="#1E293B" font-size="13.8" font-weight="600">Chuẩn UTF-8 BOM</text></g>
+<g filter="url(#shadow)"><ellipse cx="676" cy="434" rx="132" ry="38" fill="#EEF7FF" stroke="#1E6091" stroke-width="2.1" stroke-dasharray="6,4"/><text x="676" y="429.5" text-anchor="middle" fill="#155E75" font-size="15.2" font-weight="700">Khử OWASP Formula</text><text x="676" y="449.5" text-anchor="middle" fill="#334155" font-size="13.8" font-weight="600">Injection &amp; Audit SHA-256</text></g>
+  <g><circle cx="68" cy="246" r="15.5" fill="#EAF2F8" stroke="#1B4F72" stroke-width="2.8"/><line x1="68" y1="261.5" x2="68" y2="300" stroke="#1B4F72" stroke-width="2.8"/><line x1="46" y1="275" x2="90" y2="275" stroke="#1B4F72" stroke-width="2.8"/><line x1="68" y1="300" x2="49" y2="329" stroke="#1B4F72" stroke-width="2.8"/><line x1="68" y1="300" x2="87" y2="329" stroke="#1B4F72" stroke-width="2.8"/><text x="68" y="352" text-anchor="middle" fill="#0F172A" font-size="15.2" font-weight="700">Người dùng</text><text x="68" y="371" text-anchor="middle" fill="#475569" font-size="13.6" font-weight="600">(Personal User)</text></g>
+</svg>

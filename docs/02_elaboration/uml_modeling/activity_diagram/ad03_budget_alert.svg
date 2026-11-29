@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 680" width="980" height="680" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#1E293B"/>
+    </marker>
+  </defs>
+
+  <rect width="980" height="680" fill="#FFFFFF"/>
+
+  <!-- Classic Visual Paradigm Swimlane Frame -->
+  <rect x="18" y="16" width="944" height="648" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="18" y="16" width="944" height="44" fill="#E2E8F0" stroke="#1E293B" stroke-width="1.8"/>
+  <line x1="318" y1="16" x2="318" y2="664" stroke="#1E293B" stroke-width="1.5"/>
+  <line x1="662" y1="16" x2="662" y2="664" stroke="#1E293B" stroke-width="1.5"/>
+
+  <text x="168" y="44" text-anchor="middle" font-size="15.5" font-weight="700" fill="#0F172A">Người dùng &amp; Giao diện SPA</text>
+  <text x="490" y="44" text-anchor="middle" font-size="15.5" font-weight="700" fill="#0F172A">BudgetService (SYS02)</text>
+  <text x="812" y="44" text-anchor="middle" font-size="15.5" font-weight="700" fill="#0F172A">BudgetDAO &amp; MySQL InnoDB</text>
+
+  <path d="M 168.0 107.0 L 168.0 143.0" fill="none" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 296.0 172.0 L 343.0 172.0" fill="none" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 637.0 172.0 L 683.0 172.0" fill="none" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 812.0 201.0 L 812.0 230.0 L 490.0 230.0 L 490.0 252.0" fill="none" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 624.0 292.0 L 683.0 292.0" fill="none" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="652.0" y="282.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.2" font-weight="700" stroke="#FFFFFF" stroke-width="4.5" stroke-linejoin="round">[Có]</text><text x="652.0" y="282.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.2" font-weight="700" fill="#1E293B">[Có]</text>
+<path d="M 490.0 332.0 L 490.0 384.0" fill="none" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="524.0" y="362.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.2" font-weight="700" stroke="#FFFFFF" stroke-width="4.5" stroke-linejoin="round">[Không]</text><text x="524.0" y="362.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.2" font-weight="700" fill="#1E293B">[Không]</text>
+<path d="M 624.0 424.0 L 683.0 424.0" fill="none" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="652.0" y="414.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.2" font-weight="700" stroke="#FFFFFF" stroke-width="4.5" stroke-linejoin="round">[Có]</text><text x="652.0" y="414.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.2" font-weight="700" fill="#1E293B">[Có]</text>
+<path d="M 356.0 424.0 L 296.0 424.0" fill="none" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="326.0" y="414.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.2" font-weight="700" stroke="#FFFFFF" stroke-width="4.5" stroke-linejoin="round">[Không]</text><text x="326.0" y="414.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.2" font-weight="700" fill="#1E293B">[Không]</text>
+<path d="M 168.0 453.0 L 168.0 488.0 L 490.0 488.0 L 490.0 519.0" fill="none" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 941.0 292.0 L 952.0 292.0 L 952.0 548.0 L 941.0 548.0" fill="none" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 812.0 453.0 L 812.0 519.0" fill="none" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 683.0 548.0 L 637.0 548.0" fill="none" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 343.0 548.0 L 296.0 548.0" fill="none" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 168.0 577.0 L 168.0 615.0" fill="none" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arr)"/>
+  <circle cx="168" cy="96" r="11" fill="#111827"/>
+<circle cx="168" cy="628" r="13" fill="#FFFFFF" stroke="#111827" stroke-width="2.4"/>
+<circle cx="168" cy="628" r="7.5" fill="#111827"/>
+<g>
+<rect x="40.0" y="143.0" width="256.0" height="58.0" rx="16" ry="16" fill="#BCE3FA" stroke="#1E293B" stroke-width="1.6"/>
+<text x="168.0" y="168.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.6" font-weight="700" fill="#0F172A">1. Ghi sổ Chi tiêu POSTED</text>
+<text x="168.0" y="186.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.6" font-weight="600" fill="#0F172A">(LedgerService Commit)</text>
+</g>
+<g>
+<rect x="343.0" y="143.0" width="294.0" height="58.0" rx="16" ry="16" fill="#BCE3FA" stroke="#1E293B" stroke-width="1.6"/>
+<text x="490.0" y="168.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.6" font-weight="700" fill="#0F172A">2. Tính Chi tiêu Ròng Tháng</text>
+<text x="490.0" y="186.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.6" font-weight="600" fill="#0F172A">NetSpend = ΣExpense - ΣReversal</text>
+</g>
+<g>
+<rect x="683.0" y="143.0" width="258.0" height="58.0" rx="16" ry="16" fill="#BCE3FA" stroke="#1E293B" stroke-width="1.6"/>
+<text x="812.0" y="168.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.6" font-weight="700" fill="#0F172A">3. Khóa &amp; Đọc Hạn mức</text>
+<text x="812.0" y="186.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.6" font-weight="600" fill="#0F172A">limit, notified_80, notified_100</text>
+</g>
+<g>
+<polygon points="490.0,252.0 624.0,292.0 490.0,332.0 356.0,292.0" fill="#FEF9C3" stroke="#1E293B" stroke-width="1.6"/>
+<text x="490.0" y="288.6" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#111827">Tỷ lệ &gt;= 100%</text>
+<text x="490.0" y="305.1" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#111827">&amp; notified_100 == 0?</text>
+</g>
+<g>
+<rect x="683.0" y="261.0" width="258.0" height="62.0" rx="16" ry="16" fill="#BCE3FA" stroke="#1E293B" stroke-width="1.6"/>
+<text x="812.0" y="288.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.6" font-weight="700" fill="#0F172A">4A. Bật CẢ 2 CỜ (Jump-Over)</text>
+<text x="812.0" y="306.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.6" font-weight="600" fill="#0F172A">notified_80=1, notified_100=1</text>
+</g>
+<g>
+<polygon points="490.0,384.0 624.0,424.0 490.0,464.0 356.0,424.0" fill="#FEF9C3" stroke="#1E293B" stroke-width="1.6"/>
+<text x="490.0" y="420.6" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#111827">Tỷ lệ &gt;= 80%</text>
+<text x="490.0" y="437.1" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#111827">&amp; notified_80 == 0?</text>
+</g>
+<g>
+<rect x="40.0" y="395.0" width="256.0" height="58.0" rx="16" ry="16" fill="#BCE3FA" stroke="#1E293B" stroke-width="1.6"/>
+<text x="168.0" y="420.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.6" font-weight="700" fill="#0F172A">Giữ trạng thái An toàn</text>
+<text x="168.0" y="438.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.6" font-weight="600" fill="#0F172A">(Không gửi trùng cảnh báo)</text>
+</g>
+<g>
+<rect x="683.0" y="395.0" width="258.0" height="58.0" rx="16" ry="16" fill="#BCE3FA" stroke="#1E293B" stroke-width="1.6"/>
+<text x="812.0" y="420.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.6" font-weight="700" fill="#0F172A">4B. Bật Cờ Cảnh báo Vàng</text>
+<text x="812.0" y="438.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.6" font-weight="600" fill="#0F172A">SET notified_80 = 1</text>
+</g>
+<g>
+<rect x="683.0" y="519.0" width="258.0" height="58.0" rx="16" ry="16" fill="#BCE3FA" stroke="#1E293B" stroke-width="1.6"/>
+<text x="812.0" y="544.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.6" font-weight="700" fill="#0F172A">5. Ghi Hộp thư Chống trùng</text>
+<text x="812.0" y="562.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.6" font-weight="600" fill="#0F172A">INSERT notifications (dedup)</text>
+</g>
+<g>
+<rect x="343.0" y="519.0" width="294.0" height="58.0" rx="16" ry="16" fill="#BCE3FA" stroke="#1E293B" stroke-width="1.6"/>
+<text x="490.0" y="544.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.6" font-weight="700" fill="#0F172A">6. Đóng gói BudgetStatusDTO</text>
+<text x="490.0" y="562.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.6" font-weight="600" fill="#0F172A">(alertLevel, spentRatio)</text>
+</g>
+<g>
+<rect x="40.0" y="519.0" width="256.0" height="58.0" rx="16" ry="16" fill="#BCE3FA" stroke="#1E293B" stroke-width="1.6"/>
+<text x="168.0" y="544.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.6" font-weight="700" fill="#0F172A">7. Cập nhật Thanh Ngân sách</text>
+<text x="168.0" y="562.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.6" font-weight="600" fill="#0F172A">&amp; Hiển thị Cảnh báo UI</text>
+</g>
+</svg>
